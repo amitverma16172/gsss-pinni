@@ -1,716 +1,1463 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%230f2c59%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 font-size=%2222%22 font-family=%22Arial%22 font-weight=%22bold%22 fill=%22white%22>G</text></svg>">
-  <title>GSSS Pini | Kullu, Himachal Pradesh</title>
-  <style>
-    :root {
-      --primary: #0f2c59;
-      --primary-dark: #091d3d;
-      --accent: #d97706;
-      --accent-light: #fef3c7;
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --radius: 10px;
-      --shadow: 0 4px 14px rgba(15, 44, 89, 0.08);
-    }
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Government Senior Secondary School, Pini — Village Pini, Tehsil Bhuntar, District Kullu, Himachal Pradesh. HPBOSE affiliated, Classes VI to XII, NSQF Vocational Education." />
+<link rel="icon" href="data:," />
+<title>GSSS Pini, Kullu | Government Senior Secondary School, Pini (H.P.)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0f2c59; --navy-dark:#091d3d; --navy-deep:#06142b;
+  --saffron:#d97706; --saffron-dark:#b45309; --saffron-soft:#fef3c7;
+  --green:#15803d;
+  --bg:#f4f6fa; --surface:#ffffff; --surface-2:#eef2f8;
+  --text:#1c2b3a; --muted:#5b6b7d; --border:#dbe3ee;
+  --shadow:0 10px 30px rgba(15,44,89,.10);
+  --shadow-sm:0 3px 12px rgba(15,44,89,.08);
+  --radius:16px; --radius-sm:10px;
+  --wrap:1180px;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0a1424; --surface:#101f36; --surface-2:#16283f;
+    --text:#e8eef7; --muted:#a7b6c9; --border:#24395a;
+    --saffron-soft:#3a2a0c;
+    --shadow:0 10px 30px rgba(0,0,0,.45); --shadow-sm:0 3px 12px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:150px}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}}
+body{
+  font-family:"Public Sans","Noto Sans Devanagari",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.6;font-size:1rem;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px;border-radius:4px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.skip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;background:var(--saffron);color:#fff;z-index:300;font-weight:700}
+.skip:focus{width:auto;height:auto;clip-path:none;left:8px;top:8px;padding:10px 16px}
+.tricolour{height:4px;background:linear-gradient(90deg,#e07b1f 0 33.3%,#e8e8e8 33.3% 66.6%,#1a7a3c 66.6% 100%)}
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-    a { text-decoration: none; color: inherit; }
+/* ---------- Top bar ---------- */
+.topbar{background:var(--navy-deep);color:#c3d2e6;font-size:.8rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;justify-content:space-between;padding-top:7px;padding-bottom:7px}
+.topbar strong{color:#fff;font-weight:700}
+.topbar .tb-left,.topbar .tb-right{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center}
+.topbar a{color:#fcd9a0;font-weight:600;padding:4px 2px}
+.topbar a:hover{text-decoration:underline}
+.textsize{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:8px;padding:2px}
+.textsize span{padding:0 6px;color:#c3d2e6;font-weight:600}
+.textsize button{background:transparent;border:0;color:#fff;font-weight:700;cursor:pointer;padding:4px 9px;border-radius:6px;font-family:inherit;min-height:32px}
+.textsize button:hover,.textsize button[aria-pressed="true"]{background:var(--saffron)}
 
-    .top-bar {
-      background: var(--primary-dark);
-      color: #cbd5e1;
-      font-size: 0.82rem;
-      padding: 6px 5%;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-    .top-bar span strong { color: #fff; }
+/* ---------- Header ---------- */
+header.site{position:sticky;top:0;z-index:120;background:var(--surface);border-bottom:3px solid var(--saffron);box-shadow:0 4px 18px rgba(15,44,89,.10)}
+.header-in{display:flex;align-items:center;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0;flex:1}
+.emblem{width:62px;height:62px;flex-shrink:0;border-radius:50%;background:var(--navy);border:2px solid var(--saffron);display:grid;place-items:center;overflow:hidden}
+.brand h1{font-family:"Source Serif 4",Georgia,serif;font-size:1.32rem;line-height:1.18;color:var(--navy);font-weight:700}
+@media (prefers-color-scheme: dark){.brand h1{color:#dbe7f7}}
+.brand .hindi{font-family:"Noto Sans Devanagari",sans-serif;font-size:.92rem;color:var(--saffron-dark);font-weight:600;line-height:1.3}
+@media (prefers-color-scheme: dark){.brand .hindi{color:#f5b04c}}
+.brand .sub{display:block;font-size:.8rem;color:var(--muted);font-weight:500}
+nav.main{display:flex;align-items:center;gap:2px}
+nav.main a{font-size:.92rem;font-weight:600;color:var(--navy);padding:9px 11px;border-radius:8px;white-space:nowrap}
+@media (prefers-color-scheme: dark){nav.main a{color:#dbe7f7}}
+nav.main a:hover,nav.main a.active{background:var(--saffron-soft);color:var(--navy-dark)}
+@media (prefers-color-scheme: dark){nav.main a:hover,nav.main a.active{color:#fcd9a0}}
+nav.main a.cta{background:var(--saffron);color:#fff;margin-left:8px;padding:10px 16px}
+nav.main a.cta:hover{background:var(--saffron-dark);color:#fff}
+.burger{display:none;background:var(--navy);color:#fff;border:0;border-radius:10px;width:46px;height:46px;cursor:pointer;place-items:center;flex-shrink:0}
+.burger svg{width:24px;height:24px}
+@media (max-width:1080px){
+  .burger{display:grid}
+  nav.main{position:absolute;top:100%;left:0;right:0;background:var(--surface);flex-direction:column;align-items:stretch;padding:10px 16px 16px;box-shadow:var(--shadow);border-bottom:3px solid var(--saffron);display:none}
+  nav.main.open{display:flex}
+  nav.main a{padding:12px 14px;font-size:1rem;border-bottom:1px solid var(--border);border-radius:0}
+  nav.main a.cta{margin:12px 0 0;text-align:center;border-radius:10px;border-bottom:0}
+  .brand h1{font-size:1.08rem}.brand .sub{display:none}.emblem{width:50px;height:50px}
+}
 
-    header {
-      background: var(--surface);
-      border-bottom: 3px solid var(--accent);
-      padding: 14px 5%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-    }
-    .brand { display: flex; align-items: center; gap: 14px; }
-    .emblem {
-      width: 58px;
-      height: 58px;
-      border-radius: 50%;
-      background: var(--primary);
-      color: #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 1.1rem;
-      border: 2px solid var(--accent);
-      flex-shrink: 0;
-    }
-    .brand-text h1 {
-      font-size: 1.35rem;
-      color: var(--primary);
-      line-height: 1.2;
-    }
-    .brand-text p {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 500;
-    }
+/* ---------- Ticker ---------- */
+.ticker{background:var(--navy);color:#fff;overflow:hidden}
+.ticker-in{display:flex;align-items:stretch}
+.ticker-label{background:var(--saffron);color:#fff;font-weight:800;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:center;gap:7px;padding:8px 14px;flex-shrink:0;z-index:2}
+.ticker-viewport{overflow:hidden;flex:1;display:flex;align-items:center;mask-image:linear-gradient(90deg,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+.ticker-track{display:flex;gap:56px;white-space:nowrap;padding-left:24px;animation:ticker 38s linear infinite;font-size:.9rem}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track .ticker-item{color:#fff;padding:8px 0}
+.ticker-track b{color:#f5b04c}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.ticker-track{animation:none;flex-wrap:wrap;white-space:normal;padding:6px 0 6px 24px}}
 
-    nav ul {
-      list-style: none;
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-    nav a {
-      font-size: 0.92rem;
-      font-weight: 600;
-      color: var(--primary);
-      padding: 6px 10px;
-      border-radius: 6px;
-      transition: 0.2s;
-    }
-    nav a:hover { background: var(--accent-light); color: var(--primary-dark); }
-    .btn-portal {
-      background: var(--accent);
-      color: #fff !important;
-      padding: 8px 14px;
-      border-radius: 6px;
-    }
-    .btn-portal:hover { background: #b45309; }
+/* ---------- Hero ---------- */
+.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(217,119,6,.35),transparent 60%),linear-gradient(125deg,var(--navy-deep),var(--navy) 58%,#17407c);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:40px;align-items:center;padding-top:52px;padding-bottom:64px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(217,119,6,.22);border:1px solid rgba(245,176,76,.7);color:#fde3b8;padding:5px 14px;border-radius:99px;font-size:.82rem;font-weight:700;margin-bottom:18px}
+.hero h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.14;font-weight:700;margin-bottom:16px}
+.hero h2 em{font-style:normal;color:#f5b04c}
+.hero p.lead{color:#d7e3f2;font-size:1.06rem;max-width:560px;margin-bottom:26px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 22px;border-radius:10px;font-weight:700;font-size:.95rem;cursor:pointer;border:1.5px solid transparent;font-family:inherit;transition:background .18s,transform .18s}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-primary{background:var(--saffron);color:#fff}
+.btn-primary:hover{background:var(--saffron-dark)}
+.btn-ghost{background:transparent;border-color:rgba(255,255,255,.75);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy-dark)}
+.btn-line{background:transparent;border-color:var(--navy);color:var(--navy)}
+@media (prefers-color-scheme: dark){.btn-line{border-color:#9db8da;color:#dbe7f7}}
+.btn-line:hover{background:var(--surface-2)}
+.hero-art{position:relative}
+.hero-art .scene{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.35);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.hero-art figcaption{margin-top:10px;font-size:.8rem;color:#b9cbe2;display:flex;gap:8px;align-items:center}
+.chip-todo{display:inline-flex;align-items:center;gap:6px;border:1.5px dashed var(--saffron);color:var(--saffron-dark);background:var(--saffron-soft);border-radius:8px;padding:4px 10px;font-size:.78rem;font-weight:700}
+@media (prefers-color-scheme: dark){.chip-todo{color:#f5b04c}}
+.hero-art .chip-todo{position:absolute;top:14px;left:14px;background:rgba(6,20,43,.78);color:#fcd9a0}
+@media (max-width:920px){.hero .wrap{grid-template-columns:1fr;padding-top:38px;padding-bottom:48px}}
 
-    .hero {
-      background: linear-gradient(120deg, rgba(9,29,61,0.96), rgba(15,44,89,0.88));
-      color: #fff;
-      padding: 64px 5% 84px;
-      text-align: center;
-    }
-    .hero-badge {
-      display: inline-block;
-      background: rgba(217, 119, 6, 0.25);
-      border: 1px solid var(--accent);
-      color: #fde68a;
-      padding: 4px 14px;
-      border-radius: 99px;
-      font-size: 0.82rem;
-      margin-bottom: 14px;
-      font-weight: 600;
-    }
-    .hero h2 { font-size: 2.2rem; margin-bottom: 10px; }
-    .hero p {
-      max-width: 720px;
-      margin: 0 auto 24px;
-      color: #e2e8f0;
-      font-size: 1.02rem;
-    }
-    .hero-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
-    .btn {
-      padding: 10px 20px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      cursor: pointer;
-      border: none;
-      display: inline-block;
-    }
-    .btn-primary { background: var(--accent); color: #fff; }
-    .btn-outline { background: transparent; border: 1.5px solid #fff; color: #fff; }
+/* ---------- Stats ---------- */
+.stats{max-width:var(--wrap);margin:-34px auto 0;padding:0 20px;position:relative;z-index:5}
+.stats-in{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(5,1fr);overflow:hidden}
+.stat{padding:20px 16px;text-align:center;border-right:1px solid var(--border)}
+.stat:last-child{border-right:0}
+.stat .num{font-family:"Source Serif 4",Georgia,serif;font-size:1.65rem;font-weight:700;color:var(--navy);line-height:1.1}
+@media (prefers-color-scheme: dark){.stat .num{color:#dbe7f7}}
+.stat .lbl{font-size:.8rem;color:var(--muted);font-weight:600;margin-top:3px}
+.stat.todo .num{color:var(--saffron-dark);font-size:1.05rem;border:1.5px dashed var(--saffron);border-radius:8px;padding:6px 4px;background:var(--saffron-soft)}
+@media (max-width:860px){.stats-in{grid-template-columns:repeat(2,1fr)}.stat{border-bottom:1px solid var(--border)}.stat:last-child{grid-column:span 2;border-bottom:0}}
 
-    .quick-strip {
-      max-width: 1200px;
-      margin: -44px auto 36px;
-      padding: 0 5%;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 16px;
-    }
-    .quick-card {
-      background: var(--surface);
-      padding: 18px;
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      border-top: 4px solid var(--primary);
-      transition: transform 0.2s;
-    }
-    .quick-card:hover { transform: translateY(-4px); border-top-color: var(--accent); }
-    .quick-card h3 { font-size: 1rem; color: var(--primary); margin-bottom: 4px; }
-    .quick-card p { font-size: 0.82rem; color: var(--muted); }
+/* ---------- Sections ---------- */
+section.block{padding:56px 0 8px}
+.sec-head{max-width:720px;margin-bottom:28px}
+.sec-head .kicker{color:var(--saffron-dark);font-weight:800;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;display:flex;align-items:center;gap:10px;margin-bottom:8px}
+@media (prefers-color-scheme: dark){.sec-head .kicker{color:#f5b04c}}
+.sec-head .kicker::before{content:"";width:34px;height:3px;background:var(--saffron);border-radius:2px}
+.sec-head h2{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(1.55rem,3vw,2.05rem);color:var(--navy);line-height:1.2;font-weight:700}
+@media (prefers-color-scheme: dark){.sec-head h2{color:#e8eef7}}
+.sec-head p{color:var(--muted);margin-top:8px}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:26px}
+.reveal{opacity:1}
+.reveal.in{animation:revealIn .55s ease both}
+@keyframes revealIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.reveal.in{animation:none}}
 
-    section { max-width: 1200px; margin: 0 auto 48px; padding: 0 5%; }
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 20px;
-      border-bottom: 2px solid var(--border);
-      padding-bottom: 10px;
-    }
-    .section-head h2 { color: var(--primary); font-size: 1.5rem; }
-    .section-head span { font-size: 0.88rem; color: var(--accent); font-weight: 600; }
+/* Quick links */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.quick a{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm);display:block;transition:transform .18s,border-color .18s}
+.quick a:hover{transform:translateY(-3px);border-color:var(--saffron)}
+.icon-badge{width:46px;height:46px;border-radius:12px;background:var(--navy);color:#f5b04c;display:grid;place-items:center;margin-bottom:13px}
+.icon-badge svg{width:24px;height:24px}
+.icon-badge.saffron{background:var(--saffron);color:#fff}
+.quick h3{color:var(--navy);font-size:1.02rem;margin-bottom:4px}
+@media (prefers-color-scheme: dark){.quick h3{color:#e8eef7}}
+.quick p{font-size:.86rem;color:var(--muted)}
+@media (max-width:920px){.quick{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.quick{grid-template-columns:1fr}}
 
-    .two-col {
-      display: grid;
-      grid-template-columns: 1.25fr 1fr;
-      gap: 24px;
-    }
-    @media (max-width: 860px) { .two-col { grid-template-columns: 1fr; } }
+/* Notice + principal */
+.two-col{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;align-items:start}
+@media (max-width:920px){.two-col{grid-template-columns:1fr}}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.search{position:relative;flex:1;min-width:190px}
+.search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--muted)}
+.search input{width:100%;padding:11px 14px 11px 40px;border:1.5px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font-family:inherit;font-size:.94rem}
+.search input:focus{border-color:var(--saffron);outline:none}
+.filter-btn{padding:9px 15px;font-size:.85rem;border-radius:99px;border:1.5px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-weight:700;font-family:inherit}
+.filter-btn:hover{border-color:var(--saffron)}
+.filter-btn.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+.notice-list{list-style:none}
+.notice-item{display:flex;gap:16px;padding:16px 4px;border-bottom:1px solid var(--border);align-items:flex-start}
+.notice-item:last-child{border-bottom:0}
+.notice-date{flex-shrink:0;width:64px;text-align:center;background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:7px 2px;line-height:1.15}
+.notice-date .d{display:block;font-family:"Source Serif 4",Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--navy)}
+@media (prefers-color-scheme: dark){.notice-date .d{color:#dbe7f7}}
+.notice-date .m{font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--saffron-dark)}
+@media (prefers-color-scheme: dark){.notice-date .m{color:#f5b04c}}
+.notice-body{flex:1;min-width:0}
+.notice-title{font-weight:700;font-size:.98rem;line-height:1.4}
+.tag{display:inline-block;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:2px 9px;border-radius:99px;margin-bottom:5px}
+.tag-exam{background:#fde8e0;color:#9a3412}.tag-general{background:#dcf2e3;color:#14532d}
+@media (prefers-color-scheme: dark){.tag-exam{background:#3d2013;color:#fdba74}.tag-general{background:#123324;color:#86efac}}
+.pdf-todo{flex-shrink:0;border:1.5px dashed var(--saffron);color:var(--saffron-dark);background:var(--saffron-soft);font-size:.76rem;font-weight:700;padding:7px 11px;border-radius:8px;text-align:center;line-height:1.3}
+@media (prefers-color-scheme: dark){.pdf-todo{color:#f5b04c}}
+.empty-note{display:none;padding:22px;text-align:center;color:var(--muted);border:1.5px dashed var(--border);border-radius:12px;font-size:.92rem}
+.empty-note.show{display:block}
+.principal-head{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.avatar-todo{width:84px;height:84px;flex-shrink:0;border-radius:50%;border:2px dashed var(--saffron);background:var(--saffron-soft);display:grid;place-items:center;text-align:center;color:var(--saffron-dark);font-size:.68rem;font-weight:800;line-height:1.25;padding:8px}
+@media (prefers-color-scheme: dark){.avatar-todo{color:#f5b04c}}
+.principal-head h3{color:var(--navy);font-size:1.1rem}
+@media (prefers-color-scheme: dark){.principal-head h3{color:#e8eef7}}
+.principal-head p{font-size:.85rem;color:var(--muted)}
+.quote{border-left:4px solid var(--saffron);padding:4px 0 4px 16px;margin:16px 0;font-family:"Source Serif 4",Georgia,serif;font-size:1.06rem;color:var(--navy);line-height:1.5}
+@media (prefers-color-scheme: dark){.quote{color:#dbe7f7}}
+.panel p.body{font-size:.95rem;color:var(--text);margin-bottom:12px}
+.panel p.body:last-child{margin-bottom:0}
 
-    .panel {
-      background: var(--surface);
-      border-radius: var(--radius);
-      padding: 22px;
-      box-shadow: var(--shadow);
-      border: 1px solid var(--border);
-    }
+/* About / values */
+.about-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:22px;align-items:start}
+@media (max-width:920px){.about-grid{grid-template-columns:1fr}}
+.fact-list{list-style:none;margin-top:6px}
+.fact-list li{display:flex;justify-content:space-between;gap:18px;padding:11px 0;border-bottom:1px solid var(--border);font-size:.93rem}
+.fact-list li:last-child{border-bottom:0}
+.fact-list .k{color:var(--muted);font-weight:600;flex-shrink:0}
+.fact-list .v{font-weight:700;text-align:right}
+.vmv{display:grid;gap:16px}
+.vmv .panel{padding:22px}
+.vmv h3{display:flex;align-items:center;gap:11px;color:var(--navy);font-size:1.05rem;margin-bottom:7px}
+@media (prefers-color-scheme: dark){.vmv h3{color:#e8eef7}}
+.vmv h3 .icon-badge{width:38px;height:38px;margin:0;border-radius:10px}
+.vmv h3 .icon-badge svg{width:20px;height:20px}
+.vmv p{font-size:.93rem;color:var(--muted)}
+.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.values span{background:var(--surface-2);border:1px solid var(--border);border-radius:99px;padding:5px 13px;font-size:.84rem;font-weight:700;color:var(--navy)}
+@media (prefers-color-scheme: dark){.values span{color:#dbe7f7}}
 
-    .notice-filter { display: flex; gap: 8px; margin-bottom: 14px; flex-wrap: wrap; }
-    .filter-btn {
-      padding: 5px 12px;
-      font-size: 0.8rem;
-      border-radius: 99px;
-      border: 1px solid var(--border);
-      background: var(--bg);
-      cursor: pointer;
-      font-weight: 600;
-    }
-    .filter-btn.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+/* Academics tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:0}
+.tab-btn{padding:12px 19px;border:1.5px solid var(--border);border-bottom:0;background:var(--surface-2);color:var(--muted);font-weight:700;font-size:.93rem;border-radius:12px 12px 0 0;cursor:pointer;font-family:inherit}
+.tab-btn[aria-selected="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tab-panel{background:var(--surface);border:1px solid var(--border);border-radius:0 var(--radius) var(--radius) var(--radius);box-shadow:var(--shadow-sm);padding:30px;display:none}
+.tab-panel.active{display:grid;grid-template-columns:1.2fr 1fr;gap:32px}
+@media (max-width:820px){.tab-panel.active{grid-template-columns:1fr}.tab-panel{border-radius:var(--radius)}.tabs{gap:6px}.tab-btn{border-radius:10px;border-bottom:1.5px solid var(--border);padding:10px 14px;font-size:.87rem}}
+.tab-panel h3{font-family:"Source Serif 4",Georgia,serif;font-size:1.4rem;color:var(--navy);margin-bottom:10px}
+@media (prefers-color-scheme: dark){.tab-panel h3{color:#e8eef7}}
+.tab-panel p{color:var(--muted);font-size:.96rem;margin-bottom:14px}
+.subjects{display:flex;flex-wrap:wrap;gap:8px}
+.subjects span{background:var(--saffron-soft);color:var(--saffron-dark);border:1px solid rgba(217,119,6,.4);padding:5px 13px;border-radius:99px;font-size:.85rem;font-weight:700}
+@media (prefers-color-scheme: dark){.subjects span{color:#f5b04c}}
+.tab-side{background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:20px;align-self:start}
+.tab-side h4{color:var(--navy);font-size:.95rem;margin-bottom:10px}
+@media (prefers-color-scheme: dark){.tab-side h4{color:#e8eef7}}
+.tick-list{list-style:none;display:grid;gap:9px;font-size:.92rem}
+.tick-list li{display:flex;gap:10px;align-items:flex-start}
+.tick-list svg{width:19px;height:19px;color:var(--green);flex-shrink:0;margin-top:2px}
 
-    .notice-list { list-style: none; max-height: 360px; overflow-y: auto; }
-    .notice-item {
-      padding: 12px 0;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-    }
-    .notice-item:last-child { border-bottom: none; }
-    .notice-date {
-      background: var(--accent-light);
-      color: #92400e;
-      font-size: 0.75rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 4px;
-      white-space: nowrap;
-    }
-    .notice-title { font-size: 0.92rem; font-weight: 600; color: var(--text); }
-    .notice-dl {
-      font-size: 0.78rem;
-      color: var(--primary);
-      font-weight: 700;
-      white-space: nowrap;
-      border: 1px solid var(--primary);
-      padding: 3px 8px;
-      border-radius: 4px;
-    }
-    .notice-dl:hover { background: var(--primary); color: #fff; }
+/* Cards grid (facilities / campus / student corner) */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media (max-width:980px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid-3,.grid-4{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow-sm)}
+.card h3{color:var(--navy);font-size:1.05rem;margin-bottom:7px}
+@media (prefers-color-scheme: dark){.card h3{color:#e8eef7}}
+.card p{font-size:.92rem;color:var(--muted)}
+.card .todo-line{margin-top:13px}
+a.card{display:block;transition:transform .18s,border-color .18s}
+a.card:hover{transform:translateY(-3px);border-color:var(--saffron)}
+.card .ext{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-weight:700;font-size:.88rem;color:var(--saffron-dark)}
+@media (prefers-color-scheme: dark){.card .ext{color:#f5b04c}}
+.card .ext svg{width:15px;height:15px}
 
-    .principal-box { display: flex; flex-direction: column; gap: 14px; }
-    .principal-header { display: flex; align-items: center; gap: 14px; }
-    .principal-avatar {
-      width: 72px;
-      height: 72px;
-      border-radius: 50%;
-      background: #e2e8f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 700;
-      color: var(--primary);
-      border: 2px solid var(--accent);
-      flex-shrink: 0;
-    }
-    .principal-box p { font-size: 0.92rem; color: #334155; text-align: justify; }
+/* Admissions */
+.adm-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:22px;align-items:start}
+@media (max-width:920px){.adm-grid{grid-template-columns:1fr}}
+.steps{list-style:none;counter-reset:step;display:grid;gap:0}
+.steps li{counter-increment:step;display:flex;gap:16px;padding:15px 0;border-bottom:1px solid var(--border)}
+.steps li:last-child{border-bottom:0}
+.steps li::before{content:counter(step);flex-shrink:0;width:38px;height:38px;border-radius:50%;background:var(--navy);color:#f5b04c;font-weight:800;display:grid;place-items:center;font-size:1rem}
+.steps h4{color:var(--navy);font-size:.99rem}
+@media (prefers-color-scheme: dark){.steps h4{color:#e8eef7}}
+.steps p{font-size:.9rem;color:var(--muted)}
+form.enquiry{display:grid;gap:14px}
+form.enquiry label{font-weight:700;font-size:.88rem;color:var(--navy);display:block;margin-bottom:5px}
+@media (prefers-color-scheme: dark){form.enquiry label{color:#dbe7f7}}
+form.enquiry input,form.enquiry select,form.enquiry textarea{width:100%;padding:11px 13px;border:1.5px solid var(--border);border-radius:10px;background:var(--bg);color:var(--text);font-family:inherit;font-size:.95rem}
+form.enquiry input:focus,form.enquiry select:focus,form.enquiry textarea:focus{border-color:var(--saffron);outline:none}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:520px){.form-row{grid-template-columns:1fr}}
+.form-note{font-size:.83rem;color:var(--muted)}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+.toast{display:none;background:#dcf2e3;color:#14532d;border:1px solid #86c79b;border-radius:10px;padding:11px 14px;font-size:.9rem;font-weight:600}
+@media (prefers-color-scheme: dark){.toast{background:#123324;color:#86efac;border-color:#1f5c3a}}
+.toast.show{display:block}
 
-    .grid-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 18px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-    }
-    .card-icon { font-size: 1.8rem; margin-bottom: 8px; }
-    .card h3 { color: var(--primary); font-size: 1.08rem; margin-bottom: 6px; }
-    .card p { font-size: 0.86rem; color: var(--muted); }
+/* Facebook */
+.fb-band{background:linear-gradient(120deg,#0b2a5b,#144a9e);border-radius:20px;color:#fff;padding:34px;display:grid;grid-template-columns:1.15fr 1fr;gap:32px;align-items:center;box-shadow:var(--shadow)}
+@media (max-width:880px){.fb-band{grid-template-columns:1fr;padding:26px 22px}}
+.fb-band h3{font-family:"Source Serif 4",Georgia,serif;font-size:1.55rem;margin-bottom:10px;line-height:1.25}
+.fb-band p{color:#cfdef3;font-size:.96rem;margin-bottom:20px}
+.btn-fb{background:#fff;color:#0b2a5b}
+.btn-fb:hover{background:#e7eefb}
+.fb-posts{display:grid;gap:12px}
+.fb-slot{border:1.5px dashed rgba(255,255,255,.55);border-radius:14px;padding:16px;background:rgba(255,255,255,.06);display:flex;gap:14px;align-items:center}
+.fb-slot .thumb{width:58px;height:58px;flex-shrink:0;border-radius:10px;background:rgba(255,255,255,.14);display:grid;place-items:center;color:#bcd2f2}
+.fb-slot .thumb svg{width:26px;height:26px}
+.fb-slot h4{font-size:.94rem;margin-bottom:2px}
+.fb-slot p{font-size:.82rem;color:#b9cbe8;margin:0}
 
-    .news-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-    }
-    .news-card {
-      background: var(--surface);
-      border-radius: var(--radius);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-    }
-    .news-tag {
-      background: var(--primary);
-      color: #fff;
-      font-size: 0.75rem;
-      padding: 4px 12px;
-      display: inline-block;
-      font-weight: 600;
-    }
-    .news-body { padding: 16px; }
-    .news-body h4 { font-size: 1rem; color: var(--primary); margin: 6px 0; }
-    .news-body p { font-size: 0.85rem; color: var(--muted); }
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:880px){.gallery{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.gallery{grid-template-columns:1fr}}
+.g-item{border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;background:var(--surface);box-shadow:var(--shadow-sm);cursor:pointer;text-align:left;padding:0;font-family:inherit;width:100%}
+.g-item .scene{aspect-ratio:4/3}
+.g-item .scene svg{width:100%;height:100%}
+.g-cap{padding:14px 17px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.g-cap h3{font-size:.98rem;color:var(--navy)}
+@media (prefers-color-scheme: dark){.g-cap h3{color:#e8eef7}}
+.g-cap p{font-size:.8rem;color:var(--muted)}
+.lightbox{position:fixed;inset:0;background:rgba(4,12,26,.88);z-index:250;display:none;place-items:center;padding:20px}
+.lightbox.open{display:grid}
+.lb-box{background:var(--surface);border-radius:18px;max-width:780px;width:100%;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.lb-box .scene{aspect-ratio:16/10}
+.lb-box .scene svg{width:100%;height:100%}
+.lb-cap{padding:18px 22px;display:flex;justify-content:space-between;gap:16px;align-items:flex-start}
+.lb-cap h3{color:var(--navy)}
+@media (prefers-color-scheme: dark){.lb-cap h3{color:#e8eef7}}
+.lb-cap p{font-size:.88rem;color:var(--muted);margin-top:3px}
+.lb-close{background:var(--navy);color:#fff;border:0;width:42px;height:42px;border-radius:50%;cursor:pointer;display:grid;place-items:center;flex-shrink:0}
+.lb-close svg{width:20px;height:20px}
 
-    .pill-grid { display: flex; flex-wrap: wrap; gap: 12px; }
-    .committee-pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      padding: 12px 18px;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.9rem;
-      color: var(--primary);
-      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
-    }
+/* Tables */
+.table-wrap{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-sm);overflow:hidden}
+table{width:100%;border-collapse:collapse}
+th{background:var(--navy);color:#fff;text-align:left;padding:13px 16px;font-size:.86rem;letter-spacing:.02em}
+td{padding:13px 16px;border-bottom:1px solid var(--border);font-size:.93rem;vertical-align:top}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--surface-2)}
+td .role-tag{font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.04em;background:var(--surface-2);border:1px solid var(--border);padding:2px 9px;border-radius:99px;white-space:nowrap}
+@media (max-width:760px){
+  table.responsive thead{display:none}
+  table.responsive,table.responsive tbody,table.responsive tr,table.responsive td{display:block;width:100%}
+  table.responsive tr{border-bottom:2px solid var(--border);padding:10px 4px}
+  table.responsive tr:last-child{border-bottom:0}
+  table.responsive td{border-bottom:0;padding:5px 16px;display:flex;justify-content:space-between;gap:20px;text-align:right}
+  table.responsive td::before{content:attr(data-label);font-weight:700;color:var(--muted);text-align:left;font-size:.82rem;flex-shrink:0}
+  table.responsive td:first-child{font-size:1rem}
+}
+.committees{display:flex;flex-wrap:wrap;gap:12px}
+.committee{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:15px 19px;font-weight:700;font-size:.93rem;color:var(--navy);box-shadow:var(--shadow-sm);display:flex;align-items:center;gap:11px}
+@media (prefers-color-scheme: dark){.committee{color:#dbe7f7}}
+.committee svg{width:20px;height:20px;color:var(--saffron);flex-shrink:0}
 
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      background: var(--surface);
-      border-radius: var(--radius);
-      overflow: hidden;
-      box-shadow: var(--shadow);
-    }
-    th, td {
-      padding: 12px 16px;
-      text-align: left;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.9rem;
-    }
-    th { background: var(--primary); color: #fff; }
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:840px}
+.faq-item{background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow-sm);overflow:hidden}
+.faq-q{width:100%;background:none;border:0;text-align:left;padding:18px 20px;font-family:inherit;font-size:1rem;font-weight:700;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+@media (prefers-color-scheme: dark){.faq-q{color:#e8eef7}}
+.faq-q svg{width:20px;height:20px;flex-shrink:0;color:var(--saffron);transition:transform .25s}
+.faq-item.open .faq-q svg{transform:rotate(180deg)}
+.faq-a{display:none;padding:0 20px 19px;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+.faq-a a{color:var(--saffron-dark);font-weight:700}
+@media (prefers-color-scheme: dark){.faq-a a{color:#f5b04c}}
 
-    footer {
-      background: var(--primary-dark);
-      color: #cbd5e1;
-      padding: 42px 5% 20px;
-      margin-top: 40px;
-    }
-    .footer-grid {
-      max-width: 1200px;
-      margin: 0 auto 28px;
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 24px;
-    }
-    footer h4 { color: #fff; margin-bottom: 12px; font-size: 1.05rem; }
-    footer ul { list-style: none; font-size: 0.88rem; }
-    footer li { margin-bottom: 8px; }
-    .copyright {
-      text-align: center;
-      border-top: 1px solid #1e3a5f;
-      padding-top: 16px;
-      font-size: 0.82rem;
-      color: #94a3b8;
-    }
-
-    @media (max-width: 720px) {
-      header { position: static; }
-      nav ul { gap: 6px; }
-      nav a { padding: 5px 7px; }
-      .brand-text h1 { font-size: 1.1rem; }
-      .hero h2 { font-size: 1.65rem; }
-      .section-head { align-items: flex-start; gap: 6px; }
-    }
-  </style>
+/* Contact + footer */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:880px){.contact-grid{grid-template-columns:1fr}}
+.contact-grid .card p strong{color:var(--text)}
+footer{background:var(--navy-deep);color:#b9cbe2;margin-top:64px}
+.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:34px;padding-top:48px;padding-bottom:36px}
+@media (max-width:920px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.footer-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:1rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:4px;font-size:.9rem}
+footer ul a{padding:5px 0;display:inline-block}
+footer ul a:hover{color:#f5b04c;text-decoration:underline}
+footer .f-brand{display:flex;gap:13px;align-items:center;margin-bottom:14px}
+footer .f-brand .emblem{width:52px;height:52px}
+footer .f-brand strong{color:#fff;font-family:"Source Serif 4",Georgia,serif;font-size:1.05rem;line-height:1.3;display:block}
+footer p{font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);padding:18px 0 calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:center;font-size:.84rem;color:#8fa6c2}
+.backtop{position:fixed;right:18px;bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));width:50px;height:50px;border-radius:50%;background:var(--saffron);color:#fff;border:0;cursor:pointer;display:none;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3);z-index:150}
+.backtop.show{display:grid}
+.backtop svg{width:22px;height:22px}
+.todo-box{border:1.5px dashed var(--saffron);background:var(--saffron-soft);border-radius:12px;padding:16px 18px;font-size:.9rem;color:var(--text)}
+.todo-box strong{color:var(--saffron-dark)}
+@media (prefers-color-scheme: dark){.todo-box strong{color:#f5b04c}}
+</style>
 </head>
 <body>
-  <div class="top-bar">
-    <span><strong>Affiliated to:</strong> HPBOSE Dharamshala | <strong>UDISE Code:</strong> 02040304004</span>
-    <span>📍 Village Pini, Tehsil Bhuntar, Distt. Kullu, Himachal Pradesh - 175105</span>
-  </div>
+<a class="skip" href="#main">Skip to main content</a>
 
-  <header>
-    <div class="brand">
-            <img src="logo.png" alt="G.S.S.S. Pinni Logo" style="width: 58px; height: 58px; border-radius: 50%; object-fit: contain; background: #fff; border: 2px solid #d97706; padding: 2px;">
-      <div class="brand-text">
-        <h1>Government Senior Secondary School, Pini</h1>
-        <p>Department of Higher &amp; Elementary Education, Govt. of Himachal Pradesh</p>
+<!-- Inline SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V3"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="i-tools" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 12-10 1 8-1 13-5 15"/><path d="M4 21c4-6 8-10 12-12"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.6 8-10V5l-8-3-8 3v7c0 6.4 8 10 8 10z"/><path d="m9 11.5 2 2 4-4"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-img" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.6-.1-1.4-.2-2.2-.2-2.2 0-3.7 1.3-3.7 3.8V11H8v3h2.5v7h3z"/></symbol>
+    <symbol id="i-mega" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 14-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7l3 2.2-1.1 3.6h-3.8L9 9.2 12 7zM12 3v4M20.5 9.5 15 9.2M17.5 18.5l-3.6-5.7M6.5 18.5l3.6-5.7M3.5 9.5 9 9.2"/></symbol>
+    <symbol id="i-meal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17h16M5 17a7 7 0 0 1 14 0M12 10V8M10 8h4M3 21h18"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></symbol>
+  </defs>
+</svg>
+
+<div class="tricolour" aria-hidden="true"></div>
+
+<!-- Top utility bar -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">
+      <span><strong>Affiliated to:</strong> HPBOSE, Dharamshala</span>
+      <span><strong>UDISE Code:</strong> 02040304004</span>
+      <span class="tb-addr">Village Pini, Tehsil Bhuntar, Distt. Kullu (H.P.) – 175105</span>
+    </div>
+    <div class="tb-right">
+      <a href="mailto:gssspinikullu@gmail.com">gssspinikullu@gmail.com</a>
+      <div class="textsize" role="group" aria-label="Text size">
+        <span aria-hidden="true">Text</span>
+        <button type="button" data-size="0.92" aria-pressed="false" aria-label="Smaller text">A−</button>
+        <button type="button" data-size="1" aria-pressed="true" aria-label="Normal text size">A</button>
+        <button type="button" data-size="1.12" aria-pressed="false" aria-label="Larger text">A+</button>
       </div>
     </div>
-    <nav aria-label="Primary navigation">
-      <ul>
-        <li><a href="#notices">Notices</a></li>
-        <li><a href="#academics">Academics</a></li>
-        <li><a href="#activities">Campus Life</a></li>
-        <li><a href="#committees">Committees</a></li>
-        <li><a href="#staff">Staff</a></li>
-        <li><a href="#achievers">Achievers</a></li>
-        <li><a href="#contact" class="btn-portal">Contact / Admission</a></li>
-      </ul>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label="GSSS Pini — home">
+      <span class="emblem" aria-hidden="true">
+        <!-- School emblem: Himalayan peaks over an open book (replace with official logo when available) -->
+        <svg viewBox="0 0 64 64" width="54" height="54" role="img" aria-label="School emblem">
+          <circle cx="32" cy="15" r="5" fill="#f5b04c"/>
+          <path d="M6 38 L22 18 L30 29 L38 16 L58 38 Z" fill="#ffffff" opacity=".95"/>
+          <path d="M22 18 L26.5 24 L22 27 L17.5 23.5 Z M38 16 L42.5 22 L38 25 L33.5 21.5 Z" fill="#bcd2f2"/>
+          <path d="M12 44c6.5-3 13.5-3 20 1 6.5-4 13.5-4 20-1v9c-6.5-3-13.5-3-20 1-6.5-4-13.5-4-20-1z" fill="#d97706"/>
+          <path d="M32 45v9" stroke="#091d3d" stroke-width="2"/>
+        </svg>
+      </span>
+      <span>
+        <h1>Govt. Senior Secondary School, Pini</h1>
+        <span class="hindi" lang="hi">राजकीय वरिष्ठ माध्यमिक विद्यालय, पिनी</span>
+        <span class="sub">Department of Education, Government of Himachal Pradesh · District Kullu</span>
+      </span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <svg aria-hidden="true"><use href="#i-menu"/></svg>
+    </button>
+    <nav class="main" id="mainNav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#notices">Notices</a>
+      <a href="#academics">Academics</a>
+      <a href="#campus">Campus Life</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#staff">Staff</a>
+      <a href="#contact">Contact</a>
+      <a href="#admissions" class="cta">Admissions</a>
     </nav>
-  </header>
+  </div>
+</header>
 
-  <div class="hero">
-    <div class="hero-badge">Academic Session 2026–27 | HPBOSE Affiliated</div>
-    <h2>Empowering Rural Excellence in the Heart of Kullu Valley</h2>
-    <p>Committed to holistic secondary and senior secondary education, STEM innovation, vocational skill development, and character building in Pini, District Kullu.</p>
-    <div class="hero-actions">
-      <a href="#notices" class="btn btn-primary">Latest Circulars &amp; Date Sheets</a>
-      <a href="#academics" class="btn btn-outline">Explore Streams &amp; Classes</a>
+<!-- Announcements ticker -->
+<div class="ticker" aria-label="Latest announcements">
+  <div class="ticker-in">
+    <a class="ticker-label" href="#notices" aria-label="Latest announcements — go to notice board"><svg width="16" height="16" aria-hidden="true"><use href="#i-mega"/></svg> Latest</a>
+    <div class="ticker-viewport">
+      <div class="ticker-track" id="tickerTrack">
+        <span class="ticker-item"><b>20 Dec 2026</b> · FA-3 &amp; Pre-Board Date Sheet (Classes VI–XII) released</span>
+        <span class="ticker-item"><b>12 Dec 2026</b> · NSP &amp; HP State Scholarship verification — submit documents to office</span>
+        <span class="ticker-item"><b>28 Nov 2026</b> · On-the-Job Training schedule for NSQF Vocational students</span>
+        <span class="ticker-item"><b>15 Nov 2026</b> · HPBOSE Annual Examination form guidelines (Classes X &amp; XII)</span>
+        <span class="ticker-item"><b>Session 2026–27</b> · Admission enquiry open for Classes VI–XII</span>
+      </div>
     </div>
   </div>
+</div>
 
-  <div class="quick-strip">
-    <a href="#academics" class="quick-card">
-      <h3>📚 Classes &amp; Streams</h3>
-      <p>Classes VI to XII (Arts, Science, Commerce &amp; NSQF Vocational)</p>
+<main id="main">
+<!-- Hero -->
+<div class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="hero-badge">Academic Session 2026–27 · HPBOSE Affiliated · Classes VI–XII</span>
+      <h2>Empowering rural excellence in the heart of the <em>Kullu Valley</em></h2>
+      <p class="lead">Holistic secondary and senior secondary education for Pini and the surrounding villages — strong foundations in Science, Humanities and Mathematics, hands-on NSQF vocational training, and character building aligned with NEP 2020.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#notices"><svg aria-hidden="true"><use href="#i-mega"/></svg> Latest Notices &amp; Date Sheets</a>
+        <a class="btn btn-ghost" href="#academics"><svg aria-hidden="true"><use href="#i-book"/></svg> Explore Streams &amp; Classes</a>
+      </div>
+    </div>
+    <figure class="hero-art">
+      <span class="chip-todo">To update: real campus photo</span>
+      <div class="scene" role="img" aria-label="Illustration of the school building below Himalayan peaks in Kullu valley">
+        <svg viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice">
+          <rect width="640" height="460" fill="#bcd7f2"/>
+          <circle cx="528" cy="78" r="38" fill="#f7c948"/>
+          <path d="M0 250 L150 90 L245 190 L340 70 L470 200 L560 120 L640 210 L640 460 L0 460Z" fill="#7fa8cf"/>
+          <path d="M150 90 L185 128 L150 142 L116 126Z M340 70 L378 112 L340 128 L304 110Z M560 120 L588 150 L560 162 L534 148Z" fill="#ffffff"/>
+          <path d="M0 320 L180 220 L360 300 L640 240 L640 460 L0 460Z" fill="#3e7a4e"/>
+          <path d="M0 380 Q320 330 640 380 L640 460 L0 460Z" fill="#2f6239"/>
+          <g>
+            <rect x="185" y="300" width="270" height="92" rx="4" fill="#fdf6e9"/>
+            <path d="M172 302 L320 252 L468 302Z" fill="#b45309"/>
+            <rect x="300" y="336" width="40" height="56" fill="#0f2c59"/>
+            <g fill="#9cc3e8"><rect x="205" y="318" width="26" height="30"/><rect x="245" y="318" width="26" height="30"/><rect x="370" y="318" width="26" height="30"/><rect x="410" y="318" width="26" height="30"/></g>
+            <rect x="314" y="222" width="4" height="34" fill="#5b4636"/>
+            <path d="M318 222 h34 l-8 8 8 8 h-34z" fill="#e07b1f"/>
+          </g>
+          <g fill="#24512f"><path d="M96 392 l20-58 20 58z"/><path d="M110 356 l14-40 14 40z"/><path d="M492 396 l20-58 20 58z"/><path d="M506 360 l14-40 14 40z"/></g>
+          <path d="M292 460 L314 394 L330 394 L356 460Z" fill="#d9c9a8"/>
+        </svg>
+      </div>
+      <figcaption><svg width="15" height="15" aria-hidden="true"><use href="#i-pin"/></svg> Village Pini, Tehsil Bhuntar, District Kullu, Himachal Pradesh – 175105</figcaption>
+    </figure>
+  </div>
+</div>
+
+<!-- Stats strip (verified facts only) -->
+<div class="stats" aria-label="School at a glance">
+  <div class="stats-in">
+    <div class="stat"><div class="num">VI–XII</div><div class="lbl">Classes Offered</div></div>
+    <div class="stat"><div class="num">2</div><div class="lbl">NSQF Vocational Trades</div></div>
+    <div class="stat"><div class="num">HPBOSE</div><div class="lbl">Board Affiliation</div></div>
+    <div class="stat"><div class="num">NEP 2020</div><div class="lbl">Aligned Curriculum</div></div>
+    <div class="stat todo"><div class="num">To update</div><div class="lbl">Student Strength (add official figure)</div></div>
+  </div>
+</div>
+
+<!-- Quick links -->
+<div class="wrap">
+  <div class="quick">
+    <a href="#academics">
+      <span class="icon-badge"><svg aria-hidden="true"><use href="#i-book"/></svg></span>
+      <h3>Classes &amp; Streams</h3>
+      <p>Classes VI to XII — Science, Humanities &amp; NSQF Vocational Education.</p>
     </a>
-    <a href="#notices" class="quick-card">
-      <h3>🗓️ Academic Calendar</h3>
-      <p>FA/SA assessments, HPBOSE board schedules &amp; holidays</p>
+    <a href="#notices">
+      <span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-cal"/></svg></span>
+      <h3>Notices &amp; Date Sheets</h3>
+      <p>FA/SA assessments, HPBOSE board schedules, scholarships &amp; circulars.</p>
     </a>
-    <a href="#committees" class="quick-card">
-      <h3>🤝 SMC &amp; PTA</h3>
-      <p>School Management Committee &amp; Parent-Teacher Association</p>
+    <a href="#committees">
+      <span class="icon-badge"><svg aria-hidden="true"><use href="#i-users"/></svg></span>
+      <h3>SMC &amp; Committees</h3>
+      <p>School Management Committee, PM POSHAN, Eco Club, RTI &amp; more.</p>
     </a>
-    <a href="#activities" class="quick-card">
-      <h3>🏆 NSS, Eco &amp; Sports</h3>
-      <p>NSS unit, INSPIRE science projects, athletics &amp; cultural events</p>
+    <a href="#campus">
+      <span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-award"/></svg></span>
+      <h3>NSS, Eco &amp; Sports</h3>
+      <p>NSS unit, INSPIRE science projects, athletics &amp; cultural events.</p>
     </a>
   </div>
+</div>
 
-  <section id="notices" class="two-col">
-    <div class="panel">
-      <div class="section-head">
-        <h2>📢 Notice Board</h2>
-        <span>Session 2026–27</span>
+<!-- Notice board + Principal -->
+<section class="block" id="notices">
+  <div class="wrap">
+    <div class="two-col">
+      <div class="panel reveal">
+        <div class="sec-head" style="margin-bottom:18px">
+          <span class="kicker">Notice Board</span>
+          <h2>Notices &amp; Circulars</h2>
+          <p>Session 2026–27 · Search or filter by category.</p>
+        </div>
+        <div class="toolbar" data-filter-group="notices">
+          <div class="search">
+            <svg aria-hidden="true"><use href="#i-search"/></svg>
+            <input type="search" id="noticeSearch" placeholder="Search notices…" aria-label="Search notices">
+          </div>
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="exam">Exams / Date Sheet</button>
+          <button type="button" class="filter-btn" data-filter="general">General / Scholarship</button>
+        </div>
+        <ul class="notice-list" id="noticeList">
+          <li class="notice-item" data-cat="exam">
+            <div class="notice-date"><span class="d">20</span><span class="m">Dec 2026</span></div>
+            <div class="notice-body"><span class="tag tag-exam">Exams</span><div class="notice-title">Formative Assessment (FA-3) &amp; Pre-Board Date Sheet (Classes VI–XII)</div></div>
+            <span class="pdf-todo" title="Upload the PDF and link it here">PDF<br>to upload</span>
+          </li>
+          <li class="notice-item" data-cat="general">
+            <div class="notice-date"><span class="d">12</span><span class="m">Dec 2026</span></div>
+            <div class="notice-body"><span class="tag tag-general">Scholarship</span><div class="notice-title">NSP &amp; HP State Pre-Matric / Post-Matric Scholarship Verification Notice</div></div>
+            <span class="pdf-todo" title="Upload the PDF and link it here">PDF<br>to upload</span>
+          </li>
+          <li class="notice-item" data-cat="general">
+            <div class="notice-date"><span class="d">28</span><span class="m">Nov 2026</span></div>
+            <div class="notice-body"><span class="tag tag-general">Vocational</span><div class="notice-title">On-the-Job Training (OJT) Schedule for NSQF Vocational Students</div></div>
+            <span class="pdf-todo" title="Upload the PDF and link it here">PDF<br>to upload</span>
+          </li>
+          <li class="notice-item" data-cat="exam">
+            <div class="notice-date"><span class="d">15</span><span class="m">Nov 2026</span></div>
+            <div class="notice-body"><span class="tag tag-exam">HPBOSE</span><div class="notice-title">HPBOSE Annual Examination Form Submission Guidelines (Classes X &amp; XII)</div></div>
+            <span class="pdf-todo" title="Upload the PDF and link it here">PDF<br>to upload</span>
+          </li>
+        </ul>
+        <div class="empty-note" id="noticeEmpty">No notices match your search. Try a different keyword or category.</div>
       </div>
-      <div class="notice-filter">
-        <button class="filter-btn active" onclick="filterNotices('all', this)">All</button>
-        <button class="filter-btn" onclick="filterNotices('exam', this)">Exams / Date Sheet</button>
-        <button class="filter-btn" onclick="filterNotices('general', this)">General / Scholarship</button>
-      </div>
-      <ul class="notice-list" id="noticeList">
-        <li class="notice-item" data-cat="exam">
-          <div>
-            <span class="notice-date">Dec 20, 2026</span>
-            <div class="notice-title">Formative Assessment (FA-3) &amp; Pre-Board Date Sheet (Classes VI–XII)</div>
-          </div>
-          <a href="#" class="notice-dl">PDF ↓</a>
-        </li>
-        <li class="notice-item" data-cat="general">
-          <div>
-            <span class="notice-date">Dec 12, 2026</span>
-            <div class="notice-title">NSP &amp; HP State Pre-Matric / Post-Matric Scholarship Verification Notice</div>
-          </div>
-          <a href="#" class="notice-dl">PDF ↓</a>
-        </li>
-        <li class="notice-item" data-cat="general">
-          <div>
-            <span class="notice-date">Nov 28, 2026</span>
-            <div class="notice-title">On-the-Job Training (OJT) Schedule for NSQF Vocational Students</div>
-          </div>
-          <a href="#" class="notice-dl">PDF ↓</a>
-        </li>
-        <li class="notice-item" data-cat="exam">
-          <div>
-            <span class="notice-date">Nov 15, 2026</span>
-            <div class="notice-title">HPBOSE Annual Examination Form Submission Guidelines (Classes X &amp; XII)</div>
-          </div>
-          <a href="#" class="notice-dl">PDF ↓</a>
-        </li>
-      </ul>
-    </div>
 
-    <div class="panel">
-      <div class="section-head">
-        <h2>🎓 From Principal's Desk</h2>
-      </div>
-      <div class="principal-box">
-        <div class="principal-header">
-          <div class="principal-avatar">Principal</div>
+      <div class="panel reveal">
+        <div class="sec-head" style="margin-bottom:18px">
+          <span class="kicker">Principal's Desk</span>
+          <h2>Message from the Principal</h2>
+        </div>
+        <div class="principal-head">
+          <div class="avatar-todo">Principal<br>photo<br>to update</div>
           <div>
-            <h3 style="color: var(--primary);">Principal, GSSS Pini</h3>
-            <p style="font-size: 0.82rem; color: var(--muted);">Govt. Senior Secondary School, Pini (Kullu)</p>
+            <h3>Principal, GSSS Pini</h3>
+            <p>Govt. Senior Secondary School, Pini (Kullu)</p>
+            <span class="chip-todo" style="margin-top:6px">To update: principal's name</span>
           </div>
         </div>
-        <p>Welcome to Government Senior Secondary School, Pini. Located in the serene Parvati/Kullu valley region of Himachal Pradesh, our institution strives to deliver quality, inclusive education aligned with NEP 2020 and HPBOSE standards.</p>
-        <p>Alongside strong foundations in Sciences, Humanities, and Mathematics, we actively promote hands-on vocational training (Tourism &amp; Hospitality, Telecom), scientific temper through INSPIRE-MANAK, and physical fitness.</p>
+        <p class="body">Welcome to Government Senior Secondary School, Pini. Located in the serene Parvati / Kullu valley region of Himachal Pradesh, our institution strives to deliver quality, inclusive education aligned with NEP 2020 and HPBOSE standards.</p>
+        <blockquote class="quote">“Alongside strong foundations in Sciences, Humanities and Mathematics, we promote hands-on vocational training, scientific temper and physical fitness.”</blockquote>
+        <p class="body">We actively promote vocational training in Tourism &amp; Hospitality and Telecom, scientific temper through INSPIRE–MANAK, and all-round development through NSS, Eco Club, sports and cultural activities.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="academics">
-    <div class="section-head">
-      <h2>🏛️ Academic Wings &amp; Streams</h2>
-      <span>Classes VI to XII</span>
+<!-- About -->
+<section class="block" id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">About the School</span>
+      <h2>A government school rooted in the hills of Kullu</h2>
+      <p>Government Senior Secondary School, Pini serves students from Pini and nearby villages of Tehsil Bhuntar, District Kullu, offering Classes VI to XII under the Himachal Pradesh Board of School Education (HPBOSE), Dharamshala.</p>
     </div>
-    <div class="grid-cards">
-      <div class="card">
-        <div class="card-icon">📐</div>
-        <h3>Elementary &amp; Secondary (VI–X)</h3>
-        <p>Core curriculum in Mathematics, General Science, Social Science, English, Hindi, and Sanskrit per HPBOSE/NCERT framework.</p>
+    <div class="about-grid">
+      <div class="panel reveal">
+        <h3 style="color:var(--navy);margin-bottom:8px;font-size:1.12rem">School Profile</h3>
+        <ul class="fact-list">
+          <li><span class="k">School</span><span class="v">Govt. Senior Secondary School, Pini</span></li>
+          <li><span class="k">Address</span><span class="v">Village Pini, Tehsil Bhuntar, Distt. Kullu (H.P.) – 175105</span></li>
+          <li><span class="k">Board</span><span class="v">HPBOSE, Dharamshala</span></li>
+          <li><span class="k">UDISE Code</span><span class="v">02040304004</span></li>
+          <li><span class="k">Classes</span><span class="v">VI to XII</span></li>
+          <li><span class="k">Streams (XI–XII)</span><span class="v">Science · Humanities · NSQF Vocational</span></li>
+          <li><span class="k">Vocational Trades</span><span class="v">Tourism &amp; Hospitality · Telecom</span></li>
+          <li><span class="k">Office Timings</span><span class="v">10:00 AM – 4:00 PM (Mon–Sat)</span></li>
+          <li><span class="k">Email</span><span class="v"><a href="mailto:gssspinikullu@gmail.com" style="color:var(--saffron-dark);font-weight:700">gssspinikullu@gmail.com</a></span></li>
+        </ul>
+        <div class="todo-box" style="margin-top:18px"><strong>To update:</strong> year of establishment, brief school history, official logo, phone number and student strength — to be added from school records.</div>
       </div>
-      <div class="card">
-        <div class="card-icon">🔬</div>
-        <h3>Senior Secondary — Science</h3>
-        <p>Medical &amp; Non-Medical streams equipped with Physics, Chemistry, Biology, and Mathematics laboratories.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">📖</div>
-        <h3>Senior Secondary — Humanities</h3>
-        <p>Comprehensive Arts offerings including History, Political Science, Economics, Geography, Hindi, and English.</p>
-      </div>
-      <div class="card">
-        <div class="card-icon">🛠️</div>
-        <h3>NSQF Vocational Education</h3>
-        <p>Skill-based industry training in <strong>Tourism &amp; Hospitality</strong> and <strong>Telecom</strong> with practical OJT exposure.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="activities">
-    <div class="section-head">
-      <h2>🌟 Campus Life &amp; Activities</h2>
-      <span>Co-Curricular &amp; Community</span>
-    </div>
-    <div class="news-grid">
-      <div class="news-card">
-        <span class="news-tag">Science &amp; Innovation</span>
-        <div class="news-body">
-          <h4>INSPIRE Awards – MANAK Exhibition</h4>
-          <p>Students showcased rural hilly-area early flood warning and disaster mitigation models at district level.</p>
+      <div class="vmv">
+        <div class="panel reveal">
+          <h3><span class="icon-badge"><svg aria-hidden="true"><use href="#i-eye"/></svg></span> Our Vision</h3>
+          <p>Every child of the Pini region — regardless of background — grows into a confident, skilled and responsible citizen, rooted in the values and culture of Himachal Pradesh and ready for the opportunities of a changing world.</p>
         </div>
-      </div>
-      <div class="news-card">
-        <span class="news-tag">Vocational OJT</span>
-        <div class="news-body">
-          <h4>Industry Field Training in Kullu</h4>
-          <p>Hands-on hospitality and telecom infrastructure training conducted for Class XI &amp; XII vocational batches.</p>
+        <div class="panel reveal">
+          <h3><span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-target"/></svg></span> Our Mission</h3>
+          <p>To provide quality, inclusive and affordable education aligned with NEP 2020 and HPBOSE standards — combining strong academics, practical vocational skills, scientific temper, sports and community service.</p>
         </div>
-      </div>
-      <div class="news-card">
-        <span class="news-tag">NSS &amp; Eco Club</span>
-        <div class="news-body">
-          <h4>Cleanliness Drive &amp; Drug-Free Youth Campaign</h4>
-          <p>Awareness rallies, plantation drives, and community outreach across Pini village under NSS &amp; Eco Club.</p>
+        <div class="panel reveal">
+          <h3><span class="icon-badge"><svg aria-hidden="true"><use href="#i-heart"/></svg></span> Our Values</h3>
+          <div class="values">
+            <span>Discipline</span><span>Honesty</span><span>Hard Work</span><span>Respect</span><span>Service to Society</span><span>Care for Nature</span>
+          </div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="staff">
-    <div class="section-head">
-      <h2>👥 Staff Directory</h2>
-      <span>Session 2026–27</span>
+<!-- Academics -->
+<section class="block" id="academics">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Academics</span>
+      <h2>Academic Wings &amp; Streams</h2>
+      <p>Classes VI to XII as per HPBOSE / NCERT framework. Select a wing to see subjects and highlights.</p>
     </div>
-    <div class="notice-filter">
-      <button class="filter-btn active" onclick="filterStaff('all', this)">All Staff</button>
-      <button class="filter-btn" onclick="filterStaff('principal', this)">Principal</button>
-      <button class="filter-btn" onclick="filterStaff('teaching', this)">Teaching Staff</button>
-      <button class="filter-btn" onclick="filterStaff('non-teaching', this)">Non-Teaching</button>
-      <button class="filter-btn" onclick="filterStaff('clerk', this)">Clerical / Office</button>
+    <div class="reveal">
+      <div class="tabs" role="tablist" aria-label="Academic wings">
+        <button class="tab-btn" role="tab" id="tab-secondary" aria-selected="true" aria-controls="panel-secondary" data-tab="panel-secondary">Elementary &amp; Secondary (VI–X)</button>
+        <button class="tab-btn" role="tab" id="tab-science" aria-selected="false" aria-controls="panel-science" data-tab="panel-science">Science (XI–XII)</button>
+        <button class="tab-btn" role="tab" id="tab-humanities" aria-selected="false" aria-controls="panel-humanities" data-tab="panel-humanities">Humanities (XI–XII)</button>
+        <button class="tab-btn" role="tab" id="tab-vocational" aria-selected="false" aria-controls="panel-vocational" data-tab="panel-vocational">NSQF Vocational</button>
+      </div>
+
+      <div class="tab-panel active" role="tabpanel" id="panel-secondary" aria-labelledby="tab-secondary">
+        <div>
+          <h3>Elementary &amp; Secondary Wing — Classes VI to X</h3>
+          <p>Core curriculum in Mathematics, General Science, Social Science, English, Hindi and Sanskrit per the HPBOSE / NCERT framework, building the foundation for board examinations in Class X and stream selection in Class XI.</p>
+          <div class="subjects"><span>Mathematics</span><span>General Science</span><span>Social Science</span><span>English</span><span>Hindi</span><span>Sanskrit</span></div>
+        </div>
+        <div class="tab-side">
+          <h4>Highlights</h4>
+          <ul class="tick-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Formative &amp; Summative Assessments (FA / SA) through the session</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> INSPIRE–MANAK science innovation projects</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> PM POSHAN (Mid-Day Meal) for eligible classes</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Pre-matric scholarship guidance (NSP &amp; HP State)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-science" aria-labelledby="tab-science" hidden>
+        <div>
+          <h3>Senior Secondary — Science Stream</h3>
+          <p>Medical and Non-Medical streams for Classes XI–XII, equipped with Physics, Chemistry, Biology and Mathematics laboratories for practical, experiment-based learning.</p>
+          <div class="subjects"><span>Physics</span><span>Chemistry</span><span>Biology</span><span>Mathematics</span><span>English</span></div>
+        </div>
+        <div class="tab-side">
+          <h4>Highlights</h4>
+          <ul class="tick-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Dedicated Physics, Chemistry &amp; Biology laboratories</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Medical (PCB) and Non-Medical (PCM) combinations</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> INSPIRE–MANAK district-level innovation models</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Pre-Board preparation for HPBOSE Class XII</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-humanities" aria-labelledby="tab-humanities" hidden>
+        <div>
+          <h3>Senior Secondary — Humanities (Arts)</h3>
+          <p>Comprehensive Arts offerings for Classes XI–XII that build analytical, linguistic and civic understanding — a strong pathway towards higher education, teaching and public services.</p>
+          <div class="subjects"><span>History</span><span>Political Science</span><span>Economics</span><span>Geography</span><span>Hindi</span><span>English</span></div>
+        </div>
+        <div class="tab-side">
+          <h4>Highlights</h4>
+          <ul class="tick-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Six-subject Humanities combination</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Focus on writing, debate and civic awareness</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Post-matric scholarship guidance</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> NSS &amp; community outreach participation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" role="tabpanel" id="panel-vocational" aria-labelledby="tab-vocational" hidden>
+        <div>
+          <h3>NSQF Vocational Education</h3>
+          <p>Skill-based, industry-linked training under the National Skills Qualifications Framework (NSQF) in two trades — <strong>Tourism &amp; Hospitality</strong> and <strong>Telecom</strong> — with practical On-the-Job Training (OJT) exposure in Kullu.</p>
+          <div class="subjects"><span>Tourism &amp; Hospitality</span><span>Telecom</span><span>On-the-Job Training (OJT)</span></div>
+        </div>
+        <div class="tab-side">
+          <h4>Highlights</h4>
+          <ul class="tick-list">
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Dedicated vocational teachers for both trades</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Industry field training in Kullu for XI &amp; XII batches</li>
+            <li><svg aria-hidden="true"><use href="#i-check"/></svg> Employability skills alongside board subjects</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:14px"><span class="chip-todo">To confirm: Commerce stream — not listed in the academics section; add only if offered</span></p>
     </div>
-    <div style="overflow-x: auto;">
-      <table id="staffTable">
-        <thead>
-          <tr>
-            <th>S.No.</th>
-            <th>Name</th>
-            <th>Category</th>
-            <th>Designation / Post</th>
-            <th>Subject / Department</th>
-            <th>Qualification</th>
-          </tr>
-        </thead>
+  </div>
+</section>
+
+<!-- Facilities -->
+<section class="block" id="facilities">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Facilities</span>
+      <h2>Campus Facilities</h2>
+      <p>Learning spaces and student services available at the school. Details marked “to update” will be filled from school records.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card reveal"><span class="icon-badge"><svg aria-hidden="true"><use href="#i-flask"/></svg></span><h3>Science Laboratories</h3><p>Physics, Chemistry, Biology and Mathematics laboratories supporting practical work for the Science stream and secondary classes.</p></div>
+      <div class="card reveal"><span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-tools"/></svg></span><h3>Vocational Training</h3><p>Practical training for NSQF Tourism &amp; Hospitality and Telecom trades, with On-the-Job Training exposure in Kullu.</p></div>
+      <div class="card reveal"><span class="icon-badge"><svg aria-hidden="true"><use href="#i-book"/></svg></span><h3>Library</h3><p>Reading and reference support for students and teachers.</p><p class="todo-line"><span class="chip-todo">To update: book count &amp; timings</span></p></div>
+      <div class="card reveal"><span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-monitor"/></svg></span><h3>ICT / Computer Education</h3><p>Digital learning support aligned with NEP 2020 and DIKSHA resources.</p><p class="todo-line"><span class="chip-todo">To update: lab details</span></p></div>
+      <div class="card reveal"><span class="icon-badge"><svg aria-hidden="true"><use href="#i-ball"/></svg></span><h3>Sports &amp; Playground</h3><p>Athletics and games with representation in Under-19 block and district tournaments, District Kullu.</p></div>
+      <div class="card reveal"><span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-meal"/></svg></span><h3>PM POSHAN (Mid-Day Meal)</h3><p>Nutritious mid-day meal for eligible students, overseen by the school's PM POSHAN Committee.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Admissions -->
+<section class="block" id="admissions">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Admissions</span>
+      <h2>Admission Enquiry — Session 2026–27</h2>
+      <p>Admissions are open for Classes VI to XII, subject to seat availability and HPBOSE / departmental norms. Follow the steps below, or send an enquiry — it opens in your email app, addressed to the school office.</p>
+    </div>
+    <div class="adm-grid">
+      <div class="panel reveal">
+        <h3 style="color:var(--navy);margin-bottom:6px;font-size:1.12rem">How to Apply</h3>
+        <ol class="steps">
+          <li><div><h4>Send an enquiry or visit the office</h4><p>Use the form, email <a href="mailto:gssspinikullu@gmail.com" style="font-weight:700;color:var(--saffron-dark)">gssspinikullu@gmail.com</a>, or visit the school office between 10:00 AM – 4:00 PM (Mon–Sat).</p></div></li>
+          <li><div><h4>Collect &amp; fill the admission form</h4><p>Fill the form for the class sought. For Class XI, indicate your stream — Science, Humanities or NSQF Vocational.</p></div></li>
+          <li><div><h4>Submit documents</h4><p>Attach the documents listed below with the form at the school office.</p></div></li>
+          <li><div><h4>Verification &amp; enrolment</h4><p>The office verifies documents and confirms admission as per HPBOSE / departmental guidelines.</p></div></li>
+        </ol>
+        <h3 style="color:var(--navy);margin:20px 0 10px;font-size:1.05rem">Documents Required</h3>
+        <ul class="tick-list">
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Transfer Certificate (TC) from the previous school</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Mark sheet / result card of the previous class</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Date of birth proof (birth certificate / previous school record)</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Aadhaar copy of student and parent/guardian</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Category / income certificate, if applicable (for scholarships)</li>
+          <li><svg aria-hidden="true"><use href="#i-check"/></svg> Recent passport-size photographs</li>
+        </ul>
+        <p class="form-note" style="margin-top:12px">Please confirm the exact document list with the school office at the time of admission.</p>
+      </div>
+
+      <div class="panel reveal">
+        <h3 style="color:var(--navy);margin-bottom:16px;font-size:1.12rem">Send an Enquiry</h3>
+        <form class="enquiry" id="enquiryForm">
+          <div>
+            <label for="fName">Parent / Student Name *</label>
+            <input id="fName" name="name" type="text" required autocomplete="name" placeholder="e.g. Ramesh Kumar">
+          </div>
+          <div class="form-row">
+            <div>
+              <label for="fPhone">Mobile Number *</label>
+              <input id="fPhone" name="phone" type="tel" required autocomplete="tel" placeholder="10-digit mobile">
+            </div>
+            <div>
+              <label for="fClass">Class Sought *</label>
+              <select id="fClass" name="class" required>
+                <option value="">Select class</option>
+                <option>Class VI</option><option>Class VII</option><option>Class VIII</option>
+                <option>Class IX</option><option>Class X</option>
+                <option>Class XI — Science</option><option>Class XI — Humanities</option>
+                <option>Class XI — NSQF Vocational</option><option>Class XII</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="fVillage">Village / Address</label>
+            <input id="fVillage" name="village" type="text" placeholder="Village, Tehsil">
+          </div>
+          <div>
+            <label for="fMsg">Your Question</label>
+            <textarea id="fMsg" name="message" rows="4" placeholder="e.g. Please share admission dates and documents needed for Class IX."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary"><svg aria-hidden="true"><use href="#i-mail"/></svg> Compose Email to School</button>
+            <button type="button" class="btn btn-line" id="copyEnquiry">Copy Enquiry Text</button>
+          </div>
+          <div class="toast" id="enquiryToast" role="status"></div>
+          <p class="form-note">This form opens your email app with the enquiry pre-filled to <strong>gssspinikullu@gmail.com</strong>. Nothing is stored on this website.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Campus life -->
+<section class="block" id="campus">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Campus Life</span>
+      <h2>Activities &amp; Highlights</h2>
+      <p>Science, skills, service and sports — learning beyond the classroom. New event photos and captions from the school's Facebook Page will appear here.</p>
+    </div>
+    <div class="grid-3">
+      <!-- Facebook post slots: replace data-fb-slot cards with real post photo + caption when Facebook is connected. Do not hotlink Facebook CDN image URLs — download and store the image in assets/ instead. -->
+      <article class="card reveal" data-fb-slot>
+        <span class="icon-badge"><svg aria-hidden="true"><use href="#i-flask"/></svg></span>
+        <span class="tag tag-exam">Science &amp; Innovation</span>
+        <h3>INSPIRE Awards – MANAK Exhibition</h3>
+        <p>Students showcased rural hilly-area early flood warning and disaster mitigation models at district level.</p>
+        <p class="todo-line"><span class="chip-todo">Photo to add from Facebook</span></p>
+      </article>
+      <article class="card reveal" data-fb-slot>
+        <span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-tools"/></svg></span>
+        <span class="tag tag-general">Vocational OJT</span>
+        <h3>Industry Field Training in Kullu</h3>
+        <p>Hands-on hospitality and telecom infrastructure training conducted for Class XI &amp; XII vocational batches.</p>
+        <p class="todo-line"><span class="chip-todo">Photo to add from Facebook</span></p>
+      </article>
+      <article class="card reveal" data-fb-slot>
+        <span class="icon-badge"><svg aria-hidden="true"><use href="#i-leaf"/></svg></span>
+        <span class="tag tag-general">NSS &amp; Eco Club</span>
+        <h3>Cleanliness Drive &amp; Drug-Free Youth Campaign</h3>
+        <p>Awareness rallies, plantation drives and community outreach across Pini village under NSS &amp; Eco Club.</p>
+        <p class="todo-line"><span class="chip-todo">Photo to add from Facebook</span></p>
+      </article>
+    </div>
+
+    <!-- Facebook -->
+    <div class="fb-band reveal" style="margin-top:26px" id="facebook">
+      <div>
+        <span class="hero-badge" style="margin-bottom:14px"><svg width="16" height="16" aria-hidden="true"><use href="#i-fb"/></svg> Follow Us on Facebook</span>
+        <h3>Latest from Facebook</h3>
+        <p>School events, results, celebrations and announcements are shared on the official Facebook Page of GSSS Pini. Follow the Page to stay updated — recent posts will also be featured here on the website.</p>
+        <a class="btn btn-fb" href="https://www.facebook.com/share/1EVsDvE2Xs/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-fb"/></svg> Visit Our Facebook Page</a>
+      </div>
+      <div class="fb-posts" aria-label="Recent Facebook posts">
+        <!-- Facebook Page Plugin embed (optional): needs the Page's canonical URL (e.g. facebook.com/<pagename>), NOT the /share/ link, to render reliably. Add once the canonical URL is known.
+        <div class="fb-page" data-href="CANONICAL_PAGE_URL" data-tabs="timeline" data-width="500" data-height="420"></div>
+        -->
+        <div class="fb-slot" data-fb-slot>
+          <span class="thumb"><svg aria-hidden="true"><use href="#i-img"/></svg></span>
+          <div><h4>Latest post will appear here</h4><p>Connect Facebook to add real post photos &amp; captions.</p></div>
+        </div>
+        <div class="fb-slot" data-fb-slot>
+          <span class="thumb"><svg aria-hidden="true"><use href="#i-img"/></svg></span>
+          <div><h4>Event photos &amp; celebrations</h4><p>Annual day, sports, NSS and cultural programme updates.</p></div>
+        </div>
+        <div class="fb-slot" data-fb-slot>
+          <span class="thumb"><svg aria-hidden="true"><use href="#i-mega"/></svg></span>
+          <div><h4>Announcements &amp; results</h4><p>Board results, admissions and scholarship updates.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="block" id="gallery">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Gallery</span>
+      <h2>School Gallery</h2>
+      <p>Placeholder scenes for now — each will be replaced with real campus and Facebook photos. Tap any card to preview.</p>
+    </div>
+    <div class="gallery" id="galleryGrid">
+      <button type="button" class="g-item reveal" data-title="School Campus" data-caption="Main school building and campus at Village Pini. Replace with a real campus photograph.">
+        <span class="scene"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated placeholder: school campus"><rect width="400" height="300" fill="#bcd7f2"/><path d="M0 170 L110 70 L190 140 L270 60 L400 160 L400 300 L0 300Z" fill="#7fa8cf"/><path d="M0 220 Q200 180 400 220 L400 300 L0 300Z" fill="#3e7a4e"/><rect x="120" y="185" width="160" height="62" fill="#fdf6e9"/><path d="M108 187 L200 148 L292 187Z" fill="#b45309"/><rect x="186" y="208" width="28" height="39" fill="#0f2c59"/><g fill="#9cc3e8"><rect x="136" y="198" width="20" height="24"/><rect x="244" y="198" width="20" height="24"/></g></svg></span>
+        <span class="g-cap"><span><h3>School Campus</h3><p>Main building, Pini</p></span><span class="chip-todo">Photo to add</span></span>
+      </button>
+      <button type="button" class="g-item reveal" data-title="Science Laboratory" data-caption="Physics, Chemistry and Biology practical work. Replace with a real laboratory photograph.">
+        <span class="scene"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated placeholder: science laboratory"><rect width="400" height="300" fill="#e8f0fa"/><rect y="222" width="400" height="78" fill="#0f2c59"/><g><path d="M150 70h44M163 70v52l-34 78a10 10 0 0 0 9 14h68a10 10 0 0 0 9-14l-34-78V70" fill="#ffffff" stroke="#0f2c59" stroke-width="6"/><path d="M140 168h64l12 32a10 10 0 0 1-9 14h-70a10 10 0 0 1-9-14z" fill="#d97706"/><circle cx="160" cy="188" r="6" fill="#fff"/><circle cx="184" cy="198" r="4" fill="#fff"/></g><g fill="#7fa8cf"><circle cx="88" cy="120" r="16"/><circle cx="316" cy="104" r="22"/><circle cx="340" cy="160" r="12"/></g></svg></span>
+        <span class="g-cap"><span><h3>Science Laboratory</h3><p>Practical learning</p></span><span class="chip-todo">Photo to add</span></span>
+      </button>
+      <button type="button" class="g-item reveal" data-title="Sports & Athletics" data-caption="Under-19 block and district tournament participation. Replace with real sports photographs.">
+        <span class="scene"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated placeholder: sports ground"><rect width="400" height="300" fill="#bcd7f2"/><path d="M0 130 L130 50 L240 120 L330 60 L400 120 L400 300 L0 300Z" fill="#7fa8cf"/><rect y="196" width="400" height="104" fill="#3e7a4e"/><ellipse cx="200" cy="252" rx="150" ry="34" fill="none" stroke="#fff" stroke-width="5"/><path d="M200 218v68" stroke="#fff" stroke-width="5"/><circle cx="200" cy="252" r="17" fill="#fff" stroke="#0f2c59" stroke-width="4"/></svg></span>
+        <span class="g-cap"><span><h3>Sports &amp; Athletics</h3><p>Block &amp; district tournaments</p></span><span class="chip-todo">Photo to add</span></span>
+      </button>
+      <button type="button" class="g-item reveal" data-title="Cultural Programme" data-caption="Folk dance, music and stage performances by students. Replace with real programme photographs.">
+        <span class="scene"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated placeholder: cultural programme stage"><rect width="400" height="300" fill="#2a1450"/><path d="M0 0h74l-18 300H0zM400 0h-74l18 300h56z" fill="#9a2a2a"/><rect x="56" y="228" width="288" height="18" fill="#d97706"/><g fill="#f7c948"><circle cx="140" cy="96" r="7"/><circle cx="200" cy="70" r="7"/><circle cx="260" cy="96" r="7"/></g><path d="M140 96 L110 228h60zM200 70 L168 228h64zM260 96 L230 228h60z" fill="#ffffff" opacity=".16"/><circle cx="200" cy="168" r="17" fill="#f5b04c"/><path d="M200 185v43M172 200l28-12 28 12" stroke="#f5b04c" stroke-width="9" stroke-linecap="round"/></svg></span>
+        <span class="g-cap"><span><h3>Cultural Programme</h3><p>Music, dance &amp; stage</p></span><span class="chip-todo">Photo to add</span></span>
+      </button>
+      <button type="button" class="g-item reveal" data-title="NSS & Eco Club" data-caption="Plantation drives, cleanliness campaigns and community outreach in Pini village. Replace with real NSS photographs.">
+        <span class="scene"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated placeholder: plantation drive"><rect width="400" height="300" fill="#dff0e2"/><circle cx="330" cy="58" r="30" fill="#f7c948"/><path d="M0 226 Q200 192 400 226 L400 300 L0 300Z" fill="#3e7a4e"/><g><rect x="192" y="168" width="14" height="62" fill="#7a4a21"/><circle cx="199" cy="132" r="52" fill="#2f7a3e"/><circle cx="162" cy="158" r="32" fill="#3e9a50"/><circle cx="238" cy="158" r="32" fill="#3e9a50"/></g><g fill="#2f6239"><path d="M70 244l16-46 16 46z"/><path d="M300 244l16-46 16 46z"/></g></svg></span>
+        <span class="g-cap"><span><h3>NSS &amp; Eco Club</h3><p>Plantation &amp; cleanliness drives</p></span><span class="chip-todo">Photo to add</span></span>
+      </button>
+      <button type="button" class="g-item reveal" data-title="Annual Day & Prize Distribution" data-caption="Celebrating academic, sports and co-curricular achievers. Replace with real annual day photographs.">
+        <span class="scene"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated placeholder: trophy and annual day"><rect width="400" height="300" fill="#0f2c59"/><g fill="#f5b04c"><circle cx="70" cy="66" r="5"/><circle cx="330" cy="52" r="5"/><circle cx="292" cy="104" r="4"/><circle cx="104" cy="118" r="4"/></g><path d="M150 58h100v44a50 50 0 0 1-100 0z" fill="#f7c948"/><path d="M150 70h-30a30 30 0 0 0 34 34M250 70h30a30 30 0 0 1-34 34" fill="none" stroke="#f7c948" stroke-width="11"/><rect x="190" y="152" width="20" height="34" fill="#d97706"/><rect x="158" y="186" width="84" height="16" rx="4" fill="#f7c948"/><rect x="132" y="216" width="136" height="34" rx="6" fill="#b45309"/><path d="m200 78 6.5 13 14.5 2-10.5 10 2.5 14.5L200 111l-13 6.5L189.5 103 179 93l14.5-2z" fill="#fff"/></svg></span>
+        <span class="g-cap"><span><h3>Annual Day</h3><p>Prize distribution</p></span><span class="chip-todo">Photo to add</span></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Student corner -->
+<section class="block" id="students">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Student Corner</span>
+      <h2>Useful Links for Students &amp; Parents</h2>
+      <p>Official portals for board updates, textbooks, digital learning and scholarships.</p>
+    </div>
+    <div class="grid-3">
+      <a class="card reveal" href="https://hpbose.org" target="_blank" rel="noopener"><span class="icon-badge"><svg aria-hidden="true"><use href="#i-doc"/></svg></span><h3>HPBOSE</h3><p>HP Board of School Education — date sheets, results, syllabi and examination forms.</p><span class="ext">hpbose.org <svg aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <a class="card reveal" href="https://ncert.nic.in" target="_blank" rel="noopener"><span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-book"/></svg></span><h3>NCERT</h3><p>Free NCERT textbooks and learning resources for Classes VI–XII.</p><span class="ext">ncert.nic.in <svg aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <a class="card reveal" href="https://diksha.gov.in" target="_blank" rel="noopener"><span class="icon-badge"><svg aria-hidden="true"><use href="#i-monitor"/></svg></span><h3>DIKSHA</h3><p>National digital learning platform — courses, e-content and QR-coded textbook resources.</p><span class="ext">diksha.gov.in <svg aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <a class="card reveal" href="https://scholarships.gov.in" target="_blank" rel="noopener"><span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-award"/></svg></span><h3>National Scholarship Portal</h3><p>Apply for pre-matric and post-matric scholarships and track application status.</p><span class="ext">scholarships.gov.in <svg aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <a class="card reveal" href="https://education.hp.gov.in" target="_blank" rel="noopener"><span class="icon-badge"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><h3>HP Education Department</h3><p>Directorate of Higher Education, Himachal Pradesh — orders, schemes and circulars.</p><span class="ext">education.hp.gov.in <svg aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+      <a class="card reveal" href="https://udiseplus.gov.in" target="_blank" rel="noopener"><span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-users"/></svg></span><h3>UDISE+</h3><p>Unified District Information System for Education — school data and reports.</p><span class="ext">udiseplus.gov.in <svg aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Staff -->
+<section class="block" id="staff">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Our Team</span>
+      <h2>Staff Directory</h2>
+      <p>Session 2026–27 · Search by name or subject, or filter by category. Rows marked “to update” are placeholders for the complete staff list.</p>
+    </div>
+    <div class="toolbar reveal" data-filter-group="staff">
+      <div class="search">
+        <svg aria-hidden="true"><use href="#i-search"/></svg>
+        <input type="search" id="staffSearch" placeholder="Search staff by name, subject or post…" aria-label="Search staff">
+      </div>
+      <button type="button" class="filter-btn active" data-filter="all">All Staff</button>
+      <button type="button" class="filter-btn" data-filter="principal">Principal</button>
+      <button type="button" class="filter-btn" data-filter="teaching">Teaching</button>
+      <button type="button" class="filter-btn" data-filter="clerk">Clerical / Office</button>
+      <button type="button" class="filter-btn" data-filter="non-teaching">Non-Teaching</button>
+    </div>
+    <div class="table-wrap reveal">
+      <table class="responsive" id="staffTable">
+        <thead><tr><th>S.No.</th><th>Name</th><th>Category</th><th>Designation / Post</th><th>Subject / Department</th><th>Qualification</th></tr></thead>
         <tbody>
           <tr data-role="principal">
-            <td>1</td>
-            <td><strong>[Principal Name]</strong></td>
-            <td>Principal</td>
-            <td>Principal</td>
-            <td>Administration</td>
-            <td>M.Sc./M.A., B.Ed.</td>
+            <td data-label="S.No.">1</td>
+            <td data-label="Name"><strong>[Principal Name]</strong> <span class="chip-todo">To update</span></td>
+            <td data-label="Category"><span class="role-tag">Principal</span></td>
+            <td data-label="Designation">Principal</td>
+            <td data-label="Subject">Administration</td>
+            <td data-label="Qualification">M.Sc. / M.A., B.Ed.</td>
           </tr>
           <tr data-role="teaching">
-            <td>2</td>
-            <td>Amit</td>
-            <td>Teaching</td>
-            <td>TGT (Non-Medical)</td>
-            <td>Mathematics (Classes VI–X)</td>
-            <td>M.Sc. Physics, B.Ed.</td>
+            <td data-label="S.No.">2</td>
+            <td data-label="Name"><strong>Amit</strong></td>
+            <td data-label="Category"><span class="role-tag">Teaching</span></td>
+            <td data-label="Designation">TGT (Non-Medical)</td>
+            <td data-label="Subject">Mathematics (Classes VI–X)</td>
+            <td data-label="Qualification">M.Sc. Physics, B.Ed.</td>
           </tr>
           <tr data-role="teaching">
-            <td>3</td>
-            <td>Hemant Bhandari</td>
-            <td>Teaching</td>
-            <td>Vocational Teacher</td>
-            <td>Tourism &amp; Hospitality</td>
-            <td>[Qualification]</td>
+            <td data-label="S.No.">3</td>
+            <td data-label="Name"><strong>Hemant Bhandari</strong></td>
+            <td data-label="Category"><span class="role-tag">Teaching</span></td>
+            <td data-label="Designation">Vocational Teacher</td>
+            <td data-label="Subject">Tourism &amp; Hospitality</td>
+            <td data-label="Qualification"><span class="chip-todo">To update</span></td>
           </tr>
           <tr data-role="teaching">
-            <td>4</td>
-            <td>Maheshwar Singh</td>
-            <td>Teaching</td>
-            <td>Vocational Teacher</td>
-            <td>Telecom</td>
-            <td>[Qualification]</td>
+            <td data-label="S.No.">4</td>
+            <td data-label="Name"><strong>Maheshwar Singh</strong></td>
+            <td data-label="Category"><span class="role-tag">Teaching</span></td>
+            <td data-label="Designation">Vocational Teacher</td>
+            <td data-label="Subject">Telecom</td>
+            <td data-label="Qualification"><span class="chip-todo">To update</span></td>
           </tr>
           <tr data-role="teaching">
-            <td>5</td>
-            <td>[Lecturer / TGT Name]</td>
-            <td>Teaching</td>
-            <td>Lecturer / PGT</td>
-            <td>[Subject]</td>
-            <td>[Qualification]</td>
+            <td data-label="S.No.">5</td>
+            <td data-label="Name">[Lecturer / TGT Name] <span class="chip-todo">To update</span></td>
+            <td data-label="Category"><span class="role-tag">Teaching</span></td>
+            <td data-label="Designation">Lecturer / PGT</td>
+            <td data-label="Subject">[Subject]</td>
+            <td data-label="Qualification">[Qualification]</td>
           </tr>
           <tr data-role="clerk">
-            <td>6</td>
-            <td>[Clerk / Sr. Assistant Name]</td>
-            <td>Clerical</td>
-            <td>Clerk / Junior Office Assistant</td>
-            <td>School Office &amp; Records</td>
-            <td>[Qualification]</td>
+            <td data-label="S.No.">6</td>
+            <td data-label="Name">[Clerk / Sr. Assistant Name] <span class="chip-todo">To update</span></td>
+            <td data-label="Category"><span class="role-tag">Clerical</span></td>
+            <td data-label="Designation">Clerk / Junior Office Assistant</td>
+            <td data-label="Subject">School Office &amp; Records</td>
+            <td data-label="Qualification">[Qualification]</td>
           </tr>
           <tr data-role="non-teaching">
-            <td>7</td>
-            <td>[Peon / Lab Attendant Name]</td>
-            <td>Non-Teaching</td>
-            <td>Peon / Lab Attendant / Sweeper</td>
-            <td>Campus Support</td>
-            <td>—</td>
+            <td data-label="S.No.">7</td>
+            <td data-label="Name">[Peon / Lab Attendant Name] <span class="chip-todo">To update</span></td>
+            <td data-label="Category"><span class="role-tag">Non-Teaching</span></td>
+            <td data-label="Designation">Peon / Lab Attendant / Sweeper</td>
+            <td data-label="Subject">Campus Support</td>
+            <td data-label="Qualification">—</td>
           </tr>
         </tbody>
       </table>
+      <div class="empty-note" id="staffEmpty" style="margin:16px">No staff members match your search. Try a different name or category.</div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="committees">
-    <div class="section-head">
-      <h2>🛡️ School Cells &amp; Committees</h2>
-      <span>Governance &amp; Student Welfare</span>
+<!-- Committees -->
+<section class="block" id="committees">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Governance</span>
+      <h2>School Cells &amp; Committees</h2>
+      <p>Statutory and welfare committees supporting governance, safety and student well-being.</p>
     </div>
-    <div class="pill-grid">
-      <div class="committee-pill">School Management Committee (SMC)</div>
-      <div class="committee-pill">Anti-Drug &amp; Nasha Nivaran Cell</div>
-      <div class="committee-pill">Student Grievance Redressal</div>
-      <div class="committee-pill">Mid-Day Meal (PM POSHAN) Committee</div>
-      <div class="committee-pill">Eco Club &amp; Disaster Management</div>
-      <div class="committee-pill">RTI &amp; Public Disclosure Cell</div>
+    <div class="committees reveal">
+      <span class="committee"><svg aria-hidden="true"><use href="#i-users"/></svg> School Management Committee (SMC)</span>
+      <span class="committee"><svg aria-hidden="true"><use href="#i-shield"/></svg> Anti-Drug &amp; Nasha Nivaran Cell</span>
+      <span class="committee"><svg aria-hidden="true"><use href="#i-mega"/></svg> Student Grievance Redressal</span>
+      <span class="committee"><svg aria-hidden="true"><use href="#i-meal"/></svg> Mid-Day Meal (PM POSHAN) Committee</span>
+      <span class="committee"><svg aria-hidden="true"><use href="#i-leaf"/></svg> Eco Club &amp; Disaster Management</span>
+      <span class="committee"><svg aria-hidden="true"><use href="#i-doc"/></svg> RTI &amp; Public Disclosure Cell</span>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="achievers">
-    <div class="section-head">
-      <h2>🏅 Academic &amp; Sports Achievers</h2>
-      <span>Roll of Honour</span>
+<!-- Achievers -->
+<section class="block" id="achievers">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Roll of Honour</span>
+      <h2>Academic &amp; Sports Achievers</h2>
+      <p>Highlights from Session 2025–26. Individual student names and photographs will be added with each new session.</p>
     </div>
-    <table>
-      <thead>
-        <tr>
-          <th>Session</th>
-          <th>Category</th>
-          <th>Achievement / Event</th>
-          <th>Level</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>2025–26</td>
-          <td>Board Examination</td>
-          <td>Merit Distinction in HPBOSE Class X &amp; XII Examinations</td>
-          <td>State / District</td>
-        </tr>
-        <tr>
-          <td>2025–26</td>
-          <td>Science &amp; Tech</td>
-          <td>INSPIRE-MANAK Innovation Prototype Selection</td>
-          <td>District Kullu</td>
-        </tr>
-        <tr>
-          <td>2025–26</td>
-          <td>Sports &amp; Athletics</td>
-          <td>Under-19 Block &amp; District Tournament Representation</td>
-          <td>District Kullu</td>
-        </tr>
-      </tbody>
-    </table>
-  </section>
+    <div class="table-wrap reveal">
+      <table class="responsive">
+        <thead><tr><th>Session</th><th>Category</th><th>Achievement / Event</th><th>Level</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Session">2025–26</td><td data-label="Category">Board Examination</td><td data-label="Achievement">Merit Distinction in HPBOSE Class X &amp; XII Examinations</td><td data-label="Level">State / District</td></tr>
+          <tr><td data-label="Session">2025–26</td><td data-label="Category">Science &amp; Tech</td><td data-label="Achievement">INSPIRE–MANAK Innovation Prototype Selection</td><td data-label="Level">District Kullu</td></tr>
+          <tr><td data-label="Session">2025–26</td><td data-label="Category">Sports &amp; Athletics</td><td data-label="Achievement">Under-19 Block &amp; District Tournament Representation</td><td data-label="Level">District Kullu</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
 
-  <footer id="contact">
-    <div class="footer-grid">
-      <div>
-        <h4>GSSS Pini, Kullu</h4>
-        <p style="font-size: 0.88rem;">Government Senior Secondary School, Pini<br>Block Kullu-II / Bhuntar, District Kullu<br>Himachal Pradesh – 175105</p>
+<!-- Mandatory disclosure -->
+<section class="block" id="disclosure">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Transparency</span>
+      <h2>Mandatory Disclosure &amp; RTI</h2>
+      <p>Public information about the school as per disclosure norms. Entries marked “to update” must be completed from official school records before publication.</p>
+    </div>
+    <div class="table-wrap reveal">
+      <table class="responsive">
+        <thead><tr><th style="width:38%">Particular</th><th>Details</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Particular"><strong>Name of School</strong></td><td data-label="Details">Government Senior Secondary School, Pini</td></tr>
+          <tr><td data-label="Particular"><strong>Address</strong></td><td data-label="Details">Village Pini, Tehsil Bhuntar, District Kullu, Himachal Pradesh – 175105</td></tr>
+          <tr><td data-label="Particular"><strong>Board / Affiliation</strong></td><td data-label="Details">Himachal Pradesh Board of School Education (HPBOSE), Dharamshala</td></tr>
+          <tr><td data-label="Particular"><strong>UDISE Code</strong></td><td data-label="Details">02040304004</td></tr>
+          <tr><td data-label="Particular"><strong>Classes &amp; Streams</strong></td><td data-label="Details">Classes VI–XII · Science, Humanities, NSQF Vocational (Tourism &amp; Hospitality, Telecom)</td></tr>
+          <tr><td data-label="Particular"><strong>Email</strong></td><td data-label="Details"><a href="mailto:gssspinikullu@gmail.com" style="color:var(--saffron-dark);font-weight:700">gssspinikullu@gmail.com</a></td></tr>
+          <tr><td data-label="Particular"><strong>Principal</strong></td><td data-label="Details"><span class="chip-todo">To update: name &amp; qualification</span></td></tr>
+          <tr><td data-label="Particular"><strong>Contact Phone</strong></td><td data-label="Details"><span class="chip-todo">To update: school phone number</span></td></tr>
+          <tr><td data-label="Particular"><strong>Student Strength</strong></td><td data-label="Details"><span class="chip-todo">To update: class-wise enrolment</span></td></tr>
+          <tr><td data-label="Particular"><strong>Teaching Staff Strength</strong></td><td data-label="Details"><span class="chip-todo">To update: sanctioned / in-position</span></td></tr>
+          <tr><td data-label="Particular"><strong>SMC</strong></td><td data-label="Details">School Management Committee constituted <span class="chip-todo">To update: chairperson &amp; members</span></td></tr>
+          <tr><td data-label="Particular"><strong>RTI</strong></td><td data-label="Details">RTI &amp; Public Disclosure Cell <span class="chip-todo">To update: PIO / APIO details</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="block" id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Help</span>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq reveal">
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Which classes and streams are offered at GSSS Pini?<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="faq-a">The school offers Classes VI to XII. In Classes XI–XII, students can choose the Science stream (Medical / Non-Medical), Humanities (Arts), or NSQF Vocational Education in Tourism &amp; Hospitality and Telecom.</div>
       </div>
-      <div>
-        <h4>Important Portals</h4>
-        <ul>
-          <li><a href="https://hpbose.org" target="_blank" rel="noopener">HP Board of School Education (HPBOSE)</a></li>
-          <li><a href="https://education.hp.gov.in" target="_blank" rel="noopener">Directorate of Higher Education, HP</a></li>
-          <li><a href="https://scholarships.gov.in" target="_blank" rel="noopener">National Scholarship Portal (NSP)</a></li>
-          <li><a href="https://udiseplus.gov.in" target="_blank" rel="noopener">UDISE+ Portal</a></li>
-        </ul>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">How do I take admission?<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="faq-a">Visit the school office between 10:00 AM – 4:00 PM (Mon–Sat), or send an enquiry through the <a href="#admissions">Admissions section</a> above. Carry the Transfer Certificate, previous mark sheet, date-of-birth proof, Aadhaar copies and photographs. Please confirm the final document list with the office.</div>
       </div>
-      <div>
-        <h4>School Office</h4>
-        <ul>
-          <li><strong>Timings:</strong> 10:00 AM – 4:00 PM (Mon–Sat)</li>
-          <li><strong>Email:</strong> gssspinikullu@gmail.com</li>
-          <li><strong>District:</strong> Kullu, Himachal Pradesh</li>
-        </ul>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">What is NSQF Vocational Education?<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="faq-a">Under the National Skills Qualifications Framework, students learn a job-oriented trade alongside regular subjects. GSSS Pini offers Tourism &amp; Hospitality and Telecom, including practical On-the-Job Training (OJT) in Kullu.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">How can students apply for scholarships?<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="faq-a">Pre-matric and post-matric scholarships are applied for on the <a href="https://scholarships.gov.in" target="_blank" rel="noopener">National Scholarship Portal</a> and HP State schemes. Watch the <a href="#notices">Notice Board</a> for verification dates and submit documents to the school office in time.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">Where can I see date sheets and results?<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="faq-a">School date sheets (FA/SA, Pre-Board) are posted on the <a href="#notices">Notice Board</a>. HPBOSE board date sheets and results are published at <a href="https://hpbose.org" target="_blank" rel="noopener">hpbose.org</a>.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button" class="faq-q" aria-expanded="false">How do I contact the school?<svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <div class="faq-a">Email <a href="mailto:gssspinikullu@gmail.com">gssspinikullu@gmail.com</a>, visit the office at Village Pini, Tehsil Bhuntar, District Kullu (H.P.) – 175105 during office hours, or follow the school's <a href="https://www.facebook.com/share/1EVsDvE2Xs/" target="_blank" rel="noopener">Facebook Page</a> for updates.</div>
       </div>
     </div>
-    <div class="copyright">
-      © 2026 Government Senior Secondary School, Pini (District Kullu, H.P.). All Rights Reserved.
-    </div>
-  </footer>
+  </div>
+</section>
 
-  <script>
-    function filterNotices(category, btn) {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('#noticeList .notice-item').forEach(item => {
-        item.style.display = (category === 'all' || item.dataset.cat === category) ? 'flex' : 'none';
+<!-- Contact -->
+<section class="block" id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Contact</span>
+      <h2>Visit or Write to Us</h2>
+      <p>Parents and visitors are welcome during office hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="card reveal">
+        <span class="icon-badge"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+        <h3>School Address</h3>
+        <p><strong>Govt. Senior Secondary School, Pini</strong><br>Village Pini, Tehsil Bhuntar,<br>District Kullu, Himachal Pradesh – 175105</p>
+        <a class="ext" href="https://www.google.com/maps/search/?api=1&amp;query=Government%20Senior%20Secondary%20School%20Pini%2C%20Bhuntar%2C%20Kullu%2C%20Himachal%20Pradesh%20175105" target="_blank" rel="noopener">Open in Maps <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+      </div>
+      <div class="card reveal">
+        <span class="icon-badge saffron"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
+        <h3>Office Timings</h3>
+        <p><strong>10:00 AM – 4:00 PM</strong><br>Monday to Saturday<br>(except gazetted holidays)</p>
+        <p class="todo-line"><span class="chip-todo">To update: school phone number</span></p>
+      </div>
+      <div class="card reveal">
+        <span class="icon-badge"><svg aria-hidden="true"><use href="#i-mail"/></svg></span>
+        <h3>Email &amp; Social</h3>
+        <p><a href="mailto:gssspinikullu@gmail.com" style="font-weight:700;color:var(--saffron-dark)">gssspinikullu@gmail.com</a><br>For admissions, certificates and general enquiries.</p>
+        <a class="ext" href="https://www.facebook.com/share/1EVsDvE2Xs/" target="_blank" rel="noopener">Facebook Page <svg aria-hidden="true"><use href="#i-ext"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer>
+  <div class="wrap footer-grid">
+    <div>
+      <div class="f-brand">
+        <span class="emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="44" height="44"><circle cx="32" cy="15" r="5" fill="#f5b04c"/><path d="M6 38 L22 18 L30 29 L38 16 L58 38 Z" fill="#ffffff" opacity=".95"/><path d="M12 44c6.5-3 13.5-3 20 1 6.5-4 13.5-4 20-1v9c-6.5-3-13.5-3-20 1-6.5-4-13.5-4-20-1z" fill="#d97706"/><path d="M32 45v9" stroke="#091d3d" stroke-width="2"/></svg>
+        </span>
+        <strong>Govt. Senior Secondary<br>School, Pini</strong>
+      </div>
+      <p>Village Pini, Tehsil Bhuntar,<br>District Kullu, Himachal Pradesh – 175105<br>UDISE Code: 02040304004</p>
+    </div>
+    <div>
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About the School</a></li>
+        <li><a href="#notices">Notice Board</a></li>
+        <li><a href="#academics">Academics &amp; Streams</a></li>
+        <li><a href="#admissions">Admissions</a></li>
+        <li><a href="#staff">Staff Directory</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Important Portals</h4>
+      <ul>
+        <li><a href="https://hpbose.org" target="_blank" rel="noopener">HPBOSE, Dharamshala</a></li>
+        <li><a href="https://education.hp.gov.in" target="_blank" rel="noopener">Directorate of Higher Education, HP</a></li>
+        <li><a href="https://scholarships.gov.in" target="_blank" rel="noopener">National Scholarship Portal</a></li>
+        <li><a href="https://udiseplus.gov.in" target="_blank" rel="noopener">UDISE+ Portal</a></li>
+        <li><a href="https://diksha.gov.in" target="_blank" rel="noopener">DIKSHA</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>School Office</h4>
+      <ul>
+        <li>Timings: 10:00 AM – 4:00 PM (Mon–Sat)</li>
+        <li><a href="mailto:gssspinikullu@gmail.com">gssspinikullu@gmail.com</a></li>
+        <li><a href="https://www.facebook.com/share/1EVsDvE2Xs/" target="_blank" rel="noopener">Facebook Page</a></li>
+        <li><a href="#disclosure">Mandatory Disclosure / RTI</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap copyright">© <span id="year">2026</span> Government Senior Secondary School, Pini (District Kullu, H.P.). All Rights Reserved.</div>
+</footer>
+
+<!-- Gallery lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lb-box">
+    <div class="scene" id="lbScene"></div>
+    <div class="lb-cap">
+      <div>
+        <h3 id="lbTitle"></h3>
+        <p id="lbCaption"></p>
+        <p style="margin-top:8px"><span class="chip-todo">Placeholder scene — replace with real photo</span></p>
+      </div>
+      <button type="button" class="lb-close" id="lbClose" aria-label="Close preview"><svg aria-hidden="true"><use href="#i-x"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<button type="button" class="backtop" id="backTop" aria-label="Back to top"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s, c){ return (c||document).querySelector(s); };
+  var $$ = function(s, c){ return Array.prototype.slice.call((c||document).querySelectorAll(s)); };
+
+  /* Year */
+  $("#year").textContent = new Date().getFullYear();
+
+  /* Mobile menu */
+  var burger = $("#burger"), nav = $("#mainNav");
+  burger.addEventListener("click", function(){
+    var open = nav.classList.toggle("open");
+    burger.setAttribute("aria-expanded", open ? "true" : "false");
+    burger.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+  });
+  $$("a", nav).forEach(function(a){
+    a.addEventListener("click", function(){
+      nav.classList.remove("open");
+      burger.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  /* Ticker: duplicate track for a seamless loop */
+  var track = $("#tickerTrack");
+  track.innerHTML += track.innerHTML;
+
+  /* Text size A- / A / A+ */
+  $$(".textsize button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      $$(".textsize button").forEach(function(b){ b.setAttribute("aria-pressed","false"); });
+      btn.setAttribute("aria-pressed","true");
+      document.documentElement.style.fontSize = (16 * parseFloat(btn.dataset.size)) + "px";
+    });
+  });
+
+  /* Academics tabs */
+  var tabBtns = $$(".tab-btn");
+  tabBtns.forEach(function(btn){
+    btn.addEventListener("click", function(){
+      tabBtns.forEach(function(b){ b.setAttribute("aria-selected","false"); });
+      btn.setAttribute("aria-selected","true");
+      $$(".tab-panel").forEach(function(p){
+        var active = p.id === btn.dataset.tab;
+        p.classList.toggle("active", active);
+        if (active) { p.removeAttribute("hidden"); } else { p.setAttribute("hidden",""); }
       });
-    }
+    });
+  });
 
-    function filterStaff(role, btn) {
-      btn.parentElement.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      document.querySelectorAll('#staffTable tbody tr').forEach(row => {
-        row.style.display = (role === 'all' || row.dataset.role === role) ? '' : 'none';
+  /* Generic scoped filter + search (notices & staff stay independent) */
+  function wireFilter(groupName, items, searchInput, emptyEl){
+    var group = document.querySelector('[data-filter-group="' + groupName + '"]');
+    var buttons = $$(".filter-btn", group);
+    var current = "all";
+    function apply(){
+      var q = searchInput.value.trim().toLowerCase();
+      var visible = 0;
+      items.forEach(function(item){
+        var catOk = current === "all" || item.dataset.cat === current || item.dataset.role === current;
+        var textOk = !q || item.textContent.toLowerCase().indexOf(q) !== -1;
+        var show = catOk && textOk;
+        item.style.display = show ? "" : "none";
+        if (show) visible++;
       });
+      emptyEl.classList.toggle("show", visible === 0);
     }
-  </script>
+    buttons.forEach(function(btn){
+      btn.addEventListener("click", function(){
+        buttons.forEach(function(b){ b.classList.remove("active"); });
+        btn.classList.add("active");
+        current = btn.dataset.filter;
+        apply();
+      });
+    });
+    searchInput.addEventListener("input", apply);
+  }
+  wireFilter("notices", $$("#noticeList .notice-item"), $("#noticeSearch"), $("#noticeEmpty"));
+  wireFilter("staff", $$("#staffTable tbody tr"), $("#staffSearch"), $("#staffEmpty"));
+
+  /* FAQ accordion */
+  $$(".faq-item").forEach(function(item){
+    var q = $(".faq-q", item);
+    q.addEventListener("click", function(){
+      var open = item.classList.toggle("open");
+      q.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* Gallery lightbox */
+  var lightbox = $("#lightbox"), lbScene = $("#lbScene"),
+      lbTitle = $("#lbTitle"), lbCaption = $("#lbCaption"), lastFocus = null;
+  function openLightbox(item){
+    lastFocus = item;
+    lbScene.innerHTML = $(".scene", item).innerHTML;
+    lbTitle.textContent = item.dataset.title;
+    lbCaption.textContent = item.dataset.caption;
+    lightbox.hidden = false;
+    lightbox.classList.add("open");
+    document.body.style.overflow = "hidden";
+    $("#lbClose").focus();
+  }
+  function closeLightbox(){
+    lightbox.classList.remove("open");
+    lightbox.hidden = true;
+    document.body.style.overflow = "";
+    if (lastFocus) lastFocus.focus();
+  }
+  $$(".g-item").forEach(function(item){
+    item.addEventListener("click", function(){ openLightbox(item); });
+  });
+  $("#lbClose").addEventListener("click", closeLightbox);
+  lightbox.addEventListener("click", function(e){ if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+  });
+
+  /* Admission enquiry -> mailto compose / copy */
+  function enquiryText(){
+    var name = $("#fName").value.trim(),
+        phone = $("#fPhone").value.trim(),
+        cls = $("#fClass").value,
+        village = $("#fVillage").value.trim(),
+        msg = $("#fMsg").value.trim();
+    return {
+      subject: "Admission Enquiry — " + (cls || "Class not selected") + " — " + (name || "Parent/Student"),
+      body: "Respected Sir/Madam,\n\nI wish to enquire about admission at Government Senior Secondary School, Pini for Session 2026-27.\n\n" +
+            "Name: " + name + "\nMobile: " + phone + "\nClass Sought: " + cls +
+            (village ? "\nVillage/Address: " + village : "") +
+            (msg ? "\n\nMy question:\n" + msg : "") +
+            "\n\nKindly guide me regarding admission dates and documents required.\n\nThank you."
+    };
+  }
+  function showToast(text){
+    var toast = $("#enquiryToast");
+    toast.textContent = text;
+    toast.classList.add("show");
+  }
+  $("#enquiryForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var t = enquiryText();
+    var mailLink = document.createElement("a");
+    mailLink.href = "mailto:gssspinikullu@gmail.com?subject=" +
+      encodeURIComponent(t.subject) + "&body=" + encodeURIComponent(t.body);
+    document.body.appendChild(mailLink);
+    mailLink.click();
+    mailLink.remove();
+    showToast("Your email app should open with the enquiry ready to send to gssspinikullu@gmail.com.");
+  });
+  $("#copyEnquiry").addEventListener("click", function(){
+    var t = enquiryText();
+    var full = "Subject: " + t.subject + "\n\n" + t.body;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(full).then(function(){
+        showToast("Enquiry text copied. Paste it into an email to gssspinikullu@gmail.com.");
+      }, function(){
+        showToast("Copy failed — please use the Compose Email button instead.");
+      });
+    } else {
+      showToast("Copy is not available in this browser — please use the Compose Email button.");
+    }
+  });
+
+  /* Scroll reveal */
+  var revealEls = $$(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  /* Back to top + active nav */
+  var backTop = $("#backTop");
+  var sections = ["about","notices","academics","campus","gallery","staff","contact"]
+    .map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  function onScroll(){
+    backTop.classList.toggle("show", window.scrollY > 700);
+    var currentId = null;
+    sections.forEach(function(sec){
+      if (sec.getBoundingClientRect().top <= 180) currentId = sec.id;
+    });
+    $$("a", nav).forEach(function(a){
+      a.classList.toggle("active", a.getAttribute("href") === "#" + currentId);
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+  backTop.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
 </body>
 </html>
